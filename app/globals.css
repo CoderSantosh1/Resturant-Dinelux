@@ -1,0 +1,84 @@
+@import "tailwindcss";
+
+@theme {
+  --color-gold: #d4a24c;
+  --color-gold-light: #ecc67e;
+  --color-gold-dark: #a87a2c;
+  --color-ink: #0b0906;
+  --color-coal: #15110c;
+  --color-char: #1e1811;
+  --color-cream: #f7f0e3;
+  --color-sand: #ece1cc;
+  --font-serif: var(--font-playfair), Georgia, serif;
+  --font-sans: var(--font-poppins), system-ui, sans-serif;
+  --font-script: var(--font-script), cursive;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--color-ink);
+  color: #e9e2d6;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: var(--color-gold);
+  color: var(--color-ink);
+}
+
+@layer components {
+  .container-x {
+    @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+  }
+  .btn-gold {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-gold px-6 py-3 text-sm font-semibold text-ink shadow-lg shadow-gold/20 transition hover:bg-gold-light hover:-translate-y-0.5 active:translate-y-0;
+  }
+  .btn-outline {
+    @apply inline-flex items-center justify-center gap-2 rounded-full border border-gold/60 px-6 py-3 text-sm font-semibold text-gold transition hover:bg-gold hover:text-ink;
+  }
+  .eyebrow {
+    @apply text-xs font-semibold uppercase tracking-[0.3em] text-gold;
+  }
+  .card-dark {
+    @apply rounded-2xl border border-white/10 bg-coal/80 backdrop-blur;
+  }
+  .input {
+    @apply w-full rounded-xl border border-white/10 bg-white/5 px-4 py-3 text-sm text-cream placeholder:text-white/40 outline-none transition focus:border-gold focus:ring-2 focus:ring-gold/30;
+  }
+  .input-light {
+    @apply w-full rounded-xl border border-black/10 bg-white px-4 py-3 text-sm text-ink placeholder:text-black/40 outline-none transition focus:border-gold focus:ring-2 focus:ring-gold/30;
+  }
+  .prose-legal h2 {
+    @apply mt-8 mb-3 font-serif text-2xl text-ink;
+  }
+  .prose-legal p,
+  .prose-legal li {
+    @apply leading-relaxed text-black/70;
+  }
+  .prose-legal ul {
+    @apply ml-5 list-disc space-y-1;
+  }
+}
+
+.img-fallback {
+  background: radial-gradient(circle at 30% 30%, #3a2c1a, #120d08);
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(24px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.animate-fade-up {
+  animation: fadeUp 0.8s ease both;
+}
+@keyframes floaty {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+.animate-floaty {
+  animation: floaty 6s ease-in-out infinite;
+}
