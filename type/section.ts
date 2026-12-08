@@ -66,7 +66,6 @@ export interface HeaderData {
   }>;
   ctaText: string;
   ctaUrl: string;
-  cartUrl: string;
   mobileMoreTitle: string;
 }
 
@@ -139,13 +138,11 @@ export interface HomeHeroData {
   titleLine2: string;
   description: string;
   bgImage: string;
-  heroImage: string;
-  heroImageAlt: string;
+  bgImageAlt: string;
   primaryBtnText: string;
   primaryBtnLink: string;
   secondaryBtnText: string;
   secondaryBtnLink: string;
-  stats: StatItem[];
 }
 
 export interface FeaturesData {
@@ -202,6 +199,7 @@ export interface MenuCatalogData {
   categories: string[];
   searchPlaceholder: string;
   emptyText: string;
+  enquireText: string;
   items: MenuItem[];
 }
 
@@ -215,8 +213,6 @@ export interface MenuShowcaseData {
   btnLink?: string;
   theme?: string;
   anchorId?: string;
-  stickyBtnText?: string;
-  stickyBtnLink?: string;
 }
 
 export interface OfferBannerData {
@@ -271,9 +267,6 @@ export interface TestimonialGridData {
 }
 
 export interface EventsBlogData {
-  eventsTagline: string;
-  eventsTitle: string;
-  eventsLink: string;
   blogTagline: string;
   blogTitle: string;
   blogLimit: number;
@@ -423,28 +416,6 @@ export interface FormSectionData {
   successMessage: string;
 }
 
-export interface EventItem {
-  title: string;
-  date: string;
-  image: string;
-  description: string;
-}
-
-export interface EventsListData {
-  title: string;
-  events: EventItem[];
-}
-
-export interface EventHostingData {
-  title: string;
-  image: string;
-  imageAlt: string;
-  eventTypes: string[];
-  fields: FormField[];
-  submitText: string;
-  successMessage: string;
-}
-
 export interface HeroSimpleData {
   tagline: string;
   title: string;
@@ -481,33 +452,6 @@ export interface DirectionsData {
   }>;
 }
 
-export interface JobsData {
-  anchorId: string;
-  tagline: string;
-  title: string;
-  applyText: string;
-  applyLink: string;
-  jobs: Array<{
-    title: string;
-    type: string;
-    location: string;
-  }>;
-}
-
-export interface GiftCardsData {
-  tagline: string;
-  title: string;
-  description: string;
-  amounts: number[];
-  defaultAmount: number;
-  cardLabel: string;
-  amountLabel: string;
-  recipientPlaceholder: string;
-  messagePlaceholder: string;
-  btnText: string;
-  note: string;
-}
-
 export interface LegalData {
   lastUpdated: string;
   contactEmail: string;
@@ -517,64 +461,12 @@ export interface LegalData {
   }>;
 }
 
-export interface SitemapData {
-  groups: Array<{
-    title: string;
-    links: LinkItem[];
-  }>;
-  blogGroupTitle: string;
-}
-
-export interface AuthData {
-  bgImage: string;
-  sideImage: string;
-  promoText: string;
-  login: {
-    tab: string;
-    title: string;
-    subtitle: string;
-    submitText: string;
-    rememberText: string;
-    forgotText: string;
-    switchText: string;
-    switchLabel: string;
-    successMessage: string;
-  };
-  register: {
-    tab: string;
-    title: string;
-    subtitle: string;
-    submitText: string;
-    agreeText: string;
-    switchText: string;
-    switchLabel: string;
-    successMessage: string;
-  };
-}
-
-export interface CartData {
+export interface EnquiryData {
+  tagline: string;
   title: string;
-  subtitle: string;
-  checkoutTitle: string;
-  checkoutSubtitle: string;
-  emptyTitle: string;
-  emptyText: string;
-  emptyBtnText: string;
-  emptyBtnLink: string;
-  continueText: string;
-  continueLink: string;
-  summaryTitle: string;
-  couponPlaceholder: string;
-  coupons: Record<string, number>;
-  taxRate: number;
-  deliveryFee: number;
-  freeDeliveryMin: number;
-  freeDeliveryText: string;
-  paymentMethods: string[];
-  successTitle: string;
-  successText: string;
-  successBtnText: string;
-  successBtnLink: string;
+  description: string;
+  subjectValue: string;
+  messageTemplate: string;
 }
 
 /* ---------------- derived item types ---------------- */
@@ -584,9 +476,7 @@ export type BreadcrumbItem = PageBannerData["breadcrumbs"][number];
 export type GalleryItem = GalleryData["images"][number];
 export type OfferItem = OffersData["offers"][number];
 export type RoomItem = RoomsData["rooms"][number];
-export type JobItem = JobsData["jobs"][number];
 export type LegalSection = LegalData["sections"][number];
-export type SitemapGroup = SitemapData["groups"][number];
 
 /* ---------------- page template config ---------------- */
 

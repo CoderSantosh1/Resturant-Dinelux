@@ -3,12 +3,10 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import type { HeaderData } from "@/type/section";
-import { useCart } from "@/components/common/Cart/CartContext";
-import { Cart, Menu, Close, Logo, Chevron } from "@/components/ui/Icons";
+import { Menu, Close, Logo, Chevron } from "@/components/ui/Icons";
 
 export default function Header({ data }: { data: HeaderData }) {
   const path = usePathname();
-  const { count } = useCart();
   const [open, setOpen] = useState(false);
   const [more, setMore] = useState(false);
   const [scrolled, setScrolled] = useState(false);
@@ -62,10 +60,6 @@ export default function Header({ data }: { data: HeaderData }) {
         </nav>
 
         <div className="flex items-center gap-3">
-          <Link href={data.cartUrl} className="relative rounded-full p-2 text-cream hover:text-gold" aria-label="Cart">
-            <Cart className="h-6 w-6" />
-            {count > 0 && <span className="absolute -right-0.5 -top-0.5 grid h-5 min-w-5 place-items-center rounded-full bg-gold px-1 text-[11px] font-bold text-ink">{count}</span>}
-          </Link>
           <Link href={data.ctaUrl} className="btn-gold hidden !px-5 !py-2.5 sm:inline-flex">{data.ctaText}</Link>
           <button className="rounded-full p-2 text-cream lg:hidden" onClick={() => setOpen((v) => !v)} aria-label="Toggle menu">
             {open ? <Close className="h-6 w-6" /> : <Menu className="h-6 w-6" />}

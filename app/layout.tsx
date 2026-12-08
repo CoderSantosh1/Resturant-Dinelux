@@ -4,7 +4,7 @@ import data from "@/data/data.json";
 import "./globals.css";
 import Header from "@/components/common/Header/Header";
 import Footer from "@/components/common/Footer/Footer";
-import { CartProvider } from "@/components/common/Cart/CartContext";
+import { EnquiryProvider } from "@/components/common/Enquiry/EnquiryContext";
 
 const playfair = Playfair_Display({ subsets: ["latin"], variable: "--font-playfair", display: "swap" });
 const poppins = Poppins({ subsets: ["latin"], weight: ["300", "400", "500", "600", "700"], variable: "--font-poppins", display: "swap" });
@@ -13,6 +13,7 @@ const script = Great_Vibes({ subsets: ["latin"], weight: "400", variable: "--fon
 const metadataData = data.common.Metadata;
 const headerData = data.common.Header.variants.DineLuxHeader1;
 const footerData = data.common.Footer.variants.DineLuxFooter1;
+const sections = data.categories.Restaurant.sections;
 
 export const metadata: Metadata = {
   title: { default: metadataData.title, template: metadataData.titleTemplate },
@@ -25,11 +26,11 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
   return (
     <html lang={metadataData.language} className={`${playfair.variable} ${poppins.variable} ${script.variable}`}>
       <body className="min-h-screen overflow-x-hidden">
-        <CartProvider>
+        <EnquiryProvider form={sections.ContactFormSection.variants.DineLuxContactForm1} enquiry={sections.Enquiry.variants.DineLuxEnquiry1}>
           <Header data={headerData} />
           <main>{children}</main>
           <Footer data={footerData} />
-        </CartProvider>
+        </EnquiryProvider>
       </body>
     </html>
   );

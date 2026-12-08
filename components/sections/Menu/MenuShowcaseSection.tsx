@@ -19,9 +19,6 @@ export default function MenuShowcaseSection({ data, catalog }: { data: MenuShowc
     <section id={data.anchorId} className="container-x scroll-mt-24 py-16">
       {data.title && <SectionTitle eyebrow={data.tagline} title={data.title} />}
       {grid}
-      {data.stickyBtnText && data.stickyBtnLink && (
-        <div className="sticky bottom-4 mt-10 flex justify-center"><Link href={data.stickyBtnLink} className="btn-gold shadow-2xl">{data.stickyBtnText}</Link></div>
-      )}
     </section>
   );
 }

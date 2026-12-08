@@ -1,13 +1,13 @@
 "use client";
 import { useState } from "react";
 import type { FormField } from "@/type/section";
-import { useCart } from "@/components/common/Cart/CartContext";
+import { useEnquiry } from "@/components/common/Enquiry/EnquiryContext";
 
-type Props = { fields: FormField[]; submitLabel: string; success: string; light?: boolean; className?: string };
+type Props = { fields: FormField[]; submitLabel: string; success: string; light?: boolean; className?: string; prefill?: Record<string, string> };
 
 /** Form rendered from data.json `fields`, shows a success state on submit (demo, no backend). */
-export default function SmartForm({ fields, submitLabel, success, light = false, className = "" }: Props) {
-  const { notify } = useCart();
+export default function SmartForm({ fields, submitLabel, success, light = false, className = "", prefill }: Props) {
+  const { notify } = useEnquiry();
   const [done, setDone] = useState(false);
   const cls = light ? "input-light" : "input";
   if (done)
@@ -24,14 +24,14 @@ export default function SmartForm({ fields, submitLabel, success, light = false,
         <label key={f.name} className={`block ${f.full ? "sm:col-span-2" : ""}`}>
           <span className={`mb-1.5 block text-xs font-medium ${light ? "text-black/60" : "text-cream/60"}`}>{f.label}</span>
           {f.type === "textarea" ? (
-            <textarea name={f.name} rows={5} required={f.required !== false} placeholder={f.placeholder || f.label} className={cls} />
+            <textarea name={f.name} defaultValue={prefill?.[f.name]} rows={5} required={f.required !== false} placeholder={f.placeholder || f.label} className={cls} />
           ) : f.type === "select" ? (
-            <select name={f.name} required={f.required !== false} className={cls} defaultValue="">
+            <select name={f.name} required={f.required !== false} className={cls} defaultValue={prefill?.[f.name] ?? ""}>
               <option value="" disabled>Select {f.label.toLowerCase()}</option>
               {f.options?.map((o) => <option key={o}>{o}</option>)}
             </select>
           ) : (
-            <input name={f.name} type={f.type || "text"} min={f.min} required={f.required !== false} placeholder={f.placeholder || f.label} className={cls} />
+            <input name={f.name} defaultValue={prefill?.[f.name]} type={f.type || "text"} min={f.min} required={f.required !== false} placeholder={f.placeholder || f.label} className={cls} />
           )}
         </label>
       ))}

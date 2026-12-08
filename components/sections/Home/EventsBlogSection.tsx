@@ -1,5 +1,5 @@
 import Link from "next/link";
-import type { EventsBlogData, EventItem, BlogItem } from "@/type/section";
+import type { EventsBlogData, BlogItem } from "@/type/section";
 import Img from "@/components/ui/Img";
 import SectionTitle from "@/components/ui/SectionTitle";
 
@@ -12,13 +12,9 @@ function MiniCard({ href, image, title, date }: { href: string; image: string; t
   );
 }
 
-export default function EventsBlogSection({ data, events, blogs }: { data: EventsBlogData; events: EventItem[]; blogs: BlogItem[] }) {
+export default function EventsBlogSection({ data, blogs }: { data: EventsBlogData; blogs: BlogItem[] }) {
   return (
     <section className="container-x grid gap-12 py-20 lg:grid-cols-2">
-      <div>
-        <SectionTitle align="left" eyebrow={data.eventsTagline} title={data.eventsTitle} />
-        <div className="space-y-4">{events.map((e) => <MiniCard key={e.title} href={data.eventsLink} {...e} />)}</div>
-      </div>
       <div>
         <SectionTitle align="left" eyebrow={data.blogTagline} title={data.blogTitle} />
         <div className="space-y-4">{blogs.slice(0, data.blogLimit).map((p) => <MiniCard key={p.slug} href={`/blog/${p.slug}`} {...p} />)}</div>

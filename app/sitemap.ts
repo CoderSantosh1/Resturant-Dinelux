@@ -1,6 +1,8 @@
 import type { MetadataRoute } from "next";
 import data from "@/data/data.json";
 
+export const dynamic = "force-static";
+
 const header = data.common.Header.variants.DineLuxHeader1;
 const blogs = data.categories.Restaurant.sections.BlogListing.variants.DineLuxBlogListing1.blogs;
 

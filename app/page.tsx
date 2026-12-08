@@ -18,12 +18,11 @@ export default function Home() {
       <FeaturesSection data={sections.Features.variants.DineLuxFeatures1} />
       <WeAreSection data={sections.AboutStory.variants.DineLuxHomeAbout1} />
       <MenuShowcaseSection data={sections.MenuShowcase.variants.DineLuxMenuHome1} catalog={sections.MenuCatalog.variants.DineLuxMenuCatalog1} />
-      <OfferBannerSection data={sections.OfferBanner.variants.DineLuxOfferBanner1} />
+      {/* <OfferBannerSection data={sections.OfferBanner.variants.DineLuxOfferBanner1} /> */}
       <TeamSection data={sections.TeamMembers.variants.DineLuxChefsPreview1} />
       <TestimonialsSection data={sections.Testimonial.variants.DineLuxTestimonial1} />
       <EventsBlogSection
         data={sections.EventsBlogPreview.variants.DineLuxEventsBlog1}
-        events={sections.EventsListing.variants.DineLuxEvents1.events}
         blogs={sections.BlogListing.variants.DineLuxBlogListing1.blogs}
       />
       <CtaBanner data={sections.CtaBanner.variants.CtaBanner} />

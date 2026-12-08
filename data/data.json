@@ -64,47 +64,22 @@
                   "url": "/testimonials"
                 },
                 {
-                  "label": "Events",
-                  "url": "/events"
-                },
-                {
                   "label": "Private Dining",
                   "url": "/private-dining"
-                },
-                {
-                  "label": "Gift Cards",
-                  "url": "/gift-cards"
                 },
                 {
                   "label": "Location / Map",
                   "url": "/location"
                 },
                 {
-                  "label": "Careers",
-                  "url": "/careers"
-                },
-                {
                   "label": "FAQ",
                   "url": "/faq"
-                },
-                {
-                  "label": "Login / Register",
-                  "url": "/login"
-                },
-                {
-                  "label": "Cart",
-                  "url": "/cart"
-                },
-                {
-                  "label": "Sitemap",
-                  "url": "/sitemap-page"
                 }
               ]
             }
           ],
           "ctaText": "Reserve a Table",
           "ctaUrl": "/reservation",
-          "cartUrl": "/cart",
           "mobileMoreTitle": "More Pages"
         }
       }
@@ -191,10 +166,6 @@
             {
               "label": "Terms & Conditions",
               "url": "/terms"
-            },
-            {
-              "label": "Sitemap",
-              "url": "/sitemap-page"
             },
             {
               "label": "FAQ",
@@ -438,23 +409,7 @@
                 },
                 {
                   "key": "CtaBanner",
-                  "component": "DineLuxCareersCta1"
-                }
-              ]
-            },
-            "events": {
-              "components": [
-                {
-                  "key": "PageBanner",
-                  "component": "DineLuxEventsPageBanner1"
-                },
-                {
-                  "key": "EventsListing",
-                  "component": "DineLuxEvents1"
-                },
-                {
-                  "key": "EventHosting",
-                  "component": "DineLuxEventHost1"
+                  "component": "CtaBanner"
                 }
               ]
             },
@@ -490,34 +445,6 @@
                 }
               ]
             },
-            "careers": {
-              "components": [
-                {
-                  "key": "CareersHero",
-                  "component": "DineLuxCareersHero1"
-                },
-                {
-                  "key": "EmployeeBenefits",
-                  "component": "DineLuxBenefits1"
-                },
-                {
-                  "key": "OpenPositions",
-                  "component": "DineLuxJobs1"
-                },
-                {
-                  "key": "FormSection",
-                  "component": "DineLuxCareerApply1"
-                }
-              ]
-            },
-            "gift-cards": {
-              "components": [
-                {
-                  "key": "GiftCards",
-                  "component": "DineLuxGiftCards1"
-                }
-              ]
-            },
             "privacy": {
               "components": [
                 {
@@ -541,34 +468,6 @@
                   "component": "DineLuxTermsContent1"
                 }
               ]
-            },
-            "sitemap": {
-              "components": [
-                {
-                  "key": "PageBanner",
-                  "component": "DineLuxSitemapPageBanner1"
-                },
-                {
-                  "key": "SitemapLinks",
-                  "component": "DineLuxSitemapLinks1"
-                }
-              ]
-            },
-            "login": {
-              "components": [
-                {
-                  "key": "AuthForm",
-                  "component": "DineLuxAuth1"
-                }
-              ]
-            },
-            "cart": {
-              "components": [
-                {
-                  "key": "Cart",
-                  "component": "DineLuxCart1"
-                }
-              ]
             }
           }
         }
@@ -589,44 +488,22 @@
               "btnText": "Order Online",
               "btnLink": "/order-online",
               "bgImage": "/images/common/dining-room.jpg"
-            },
-            "DineLuxCareersCta1": {
-              "title": "Want to join our team?",
-              "description": "We are always looking for passionate people.",
-              "btnText": "View Open Positions",
-              "btnLink": "/careers",
-              "bgImage": "/images/common/dining-room.jpg"
             }
           }
         },
         "Banner": {
           "variants": {
             "DineLuxBanner1": {
-              "tagline": "Welcome to DineLux",
-              "titleLine1": "Good Food",
-              "titleLine2": "Good Mood",
-              "description": "Experience the art of fine dining with our exclusive menu, crafted with passion and served in an elegant ambience.",
+              "tagline": "Fine Dining · New York",
+              "titleLine1": "Eat Well ",
+              "titleLine2": "Live Better",
+              "description": "Seasonal plates, crafted with passion.",
               "bgImage": "/images/home/hero-bg.jpg",
-              "heroImage": "/images/home/hero-dish.jpg",
-              "heroImageAlt": "Signature dish",
-              "primaryBtnText": "Explore Menu",
-              "primaryBtnLink": "/menu",
-              "secondaryBtnText": "Watch Video",
-              "secondaryBtnLink": "/gallery",
-              "stats": [
-                {
-                  "value": "10+",
-                  "label": "Years"
-                },
-                {
-                  "value": "50K+",
-                  "label": "Guests"
-                },
-                {
-                  "value": "4.9★",
-                  "label": "Rating"
-                }
-              ]
+              "bgImageAlt": "DineLux dining room",
+              "primaryBtnText": "Reserve a Table",
+              "primaryBtnLink": "/reservation",
+              "secondaryBtnText": "View Menu",
+              "secondaryBtnLink": "/menu"
             }
           }
         },
@@ -901,7 +778,8 @@
                   "image": "/images/menu/burger.jpg",
                   "imageAlt": "Classic Burger"
                 }
-              ]
+              ],
+              "enquireText": "Enquire"
             }
           }
         },
@@ -926,9 +804,7 @@
               "tagline": "Pick your favourites",
               "title": "What would you like today?",
               "showFilter": true,
-              "showSearch": true,
-              "stickyBtnText": "Proceed to Cart",
-              "stickyBtnLink": "/cart"
+              "showSearch": true
             }
           }
         },
@@ -1094,9 +970,6 @@
         "EventsBlogPreview": {
           "variants": {
             "DineLuxEventsBlog1": {
-              "eventsTagline": "Upcoming",
-              "eventsTitle": "Events",
-              "eventsLink": "/events",
               "blogTagline": "From the blog",
               "blogTitle": "Latest Stories",
               "blogLimit": 3
@@ -1240,21 +1113,6 @@
                 }
               ]
             },
-            "DineLuxEventsPageBanner1": {
-              "title": "Special Events",
-              "tagline": "Celebrate life's special moments",
-              "backgroundImage": "/images/events/wedding-hall.jpg",
-              "backgroundImageAlt": "",
-              "breadcrumbs": [
-                {
-                  "label": "Home",
-                  "url": "/"
-                },
-                {
-                  "label": "Events"
-                }
-              ]
-            },
             "DineLuxLocationPageBanner1": {
               "title": "Our Location",
               "tagline": "Visit us at our restaurant",
@@ -1297,21 +1155,6 @@
                 },
                 {
                   "label": "Terms & Conditions"
-                }
-              ]
-            },
-            "DineLuxSitemapPageBanner1": {
-              "title": "Sitemap",
-              "tagline": "Find your way",
-              "backgroundImage": "/images/menu/garden-salad.jpg",
-              "backgroundImageAlt": "",
-              "breadcrumbs": [
-                {
-                  "label": "Home",
-                  "url": "/"
-                },
-                {
-                  "label": "Sitemap"
                 }
               ]
             }
@@ -1520,13 +1363,13 @@
               "tagline": "Delivery & Takeaway",
               "title": "Order Online",
               "subtitle": "Delicious Food, Delivered",
-              "description": "Enjoy your favourite dishes from the comfort of your home. Hot, fresh, and on time.",
+              "description": "Pick a dish and send us an enquiry — we'll confirm your order by phone.",
               "image": "/images/menu/burger.jpg",
               "imageAlt": "Burger",
               "primaryBtnText": "Order Now",
               "primaryBtnLink": "#order",
-              "secondaryBtnText": "View Cart",
-              "secondaryBtnLink": "/cart",
+              "secondaryBtnText": "Contact Us",
+              "secondaryBtnLink": "/contact",
               "perks": [
                 {
                   "icon": "truck",
@@ -1547,9 +1390,9 @@
         "OffersGrid": {
           "variants": {
             "DineLuxOffers1": {
-              "btnText": "Grab Offer",
-              "btnLink": "/order-online",
-              "note": "Offers cannot be combined. DINE20 and WELCOME10 work at cart checkout.",
+              "btnText": "Enquire Now",
+              "btnLink": "/contact",
+              "note": "Offers cannot be combined. Mention the code when you book or order.",
               "offers": [
                 {
                   "title": "Flat 20% OFF",
@@ -1712,7 +1555,7 @@
                 {
                   "icon": "pin",
                   "title": "Address",
-                  "value": "123 Food Street, Downtown, New York, NY 10001"
+                  "value": "123 Food Street, USA,  10001"
                 },
                 {
                   "icon": "phone",
@@ -1754,6 +1597,7 @@
                   "type": "select",
                   "options": [
                     "General Enquiry",
+                    "Product Enquiry",
                     "Reservation",
                     "Feedback",
                     "Catering"
@@ -1905,130 +1749,6 @@
               ],
               "submitText": "Send Enquiry",
               "successMessage": "Thank you! We will get back to you soon."
-            },
-            "DineLuxCareerApply1": {
-              "theme": "ink",
-              "anchorId": "apply",
-              "tagline": "Apply",
-              "title": "Send Your Application",
-              "fields": [
-                {
-                  "name": "name",
-                  "label": "Full Name",
-                  "type": "text"
-                },
-                {
-                  "name": "email",
-                  "label": "Email",
-                  "type": "email"
-                },
-                {
-                  "name": "phone",
-                  "label": "Phone",
-                  "type": "tel"
-                },
-                {
-                  "name": "role",
-                  "label": "Position",
-                  "type": "select",
-                  "options": [
-                    "Head Chef",
-                    "Sous Chef",
-                    "Restaurant Manager",
-                    "Server / Waitstaff",
-                    "Barista"
-                  ]
-                },
-                {
-                  "name": "cv",
-                  "label": "Resume link (Drive / LinkedIn)",
-                  "type": "url",
-                  "full": true
-                },
-                {
-                  "name": "about",
-                  "label": "Tell us about yourself",
-                  "type": "textarea",
-                  "full": true
-                }
-              ],
-              "submitText": "Apply Now",
-              "successMessage": "Application received! We'll be in touch."
-            }
-          }
-        },
-        "EventsListing": {
-          "variants": {
-            "DineLuxEvents1": {
-              "title": "Upcoming Events",
-              "events": [
-                {
-                  "title": "Wine & Dine Night",
-                  "date": "Dec 20, 2026",
-                  "image": "/images/menu/cocktail.jpg",
-                  "description": "A five-course pairing with sommelier-selected wines."
-                },
-                {
-                  "title": "Live Music Evening",
-                  "date": "Dec 27, 2026",
-                  "image": "/images/common/dining-room.jpg",
-                  "description": "Jazz quartet, candlelight and our signature small plates."
-                },
-                {
-                  "title": "Chef's Table",
-                  "date": "Jan 08, 2027",
-                  "image": "/images/chef/kitchen.jpg",
-                  "description": "Ten seats, one kitchen, an unforgettable tasting menu."
-                }
-              ]
-            }
-          }
-        },
-        "EventHosting": {
-          "variants": {
-            "DineLuxEventHost1": {
-              "title": "Host Your Event With Us",
-              "image": "/images/events/party-setup.jpg",
-              "imageAlt": "Event setup",
-              "eventTypes": [
-                "Birthday Parties",
-                "Corporate Events",
-                "Private Dinners",
-                "Weddings",
-                "Anniversaries",
-                "Product Launches"
-              ],
-              "fields": [
-                {
-                  "name": "name",
-                  "label": "Your Name",
-                  "type": "text"
-                },
-                {
-                  "name": "phone",
-                  "label": "Phone",
-                  "type": "tel"
-                },
-                {
-                  "name": "type",
-                  "label": "Event Type",
-                  "type": "select",
-                  "options": [
-                    "Birthday",
-                    "Corporate",
-                    "Private Dinner",
-                    "Wedding",
-                    "Other"
-                  ]
-                },
-                {
-                  "name": "date",
-                  "label": "Date",
-                  "type": "date"
-                }
-              ],
-              "submitText": "Book Event",
-              "successMessage": "Thanks! Our events team will call you within 24 hours."
             }
           }
         },
@@ -2077,12 +1797,12 @@
                 {
                   "icon": "pin",
                   "title": "Address",
-                  "value": "123 Food Street, Downtown, New York, NY 10001"
+                  "value": "123 Food Street, USA, 10001"
                 },
                 {
                   "icon": "phone",
                   "title": "Call us",
-                  "value": "+91 98765 43210"
+                  "value": "+1 00000 0000"
                 },
                 {
                   "icon": "clock",
@@ -2123,108 +1843,6 @@
             }
           }
         },
-        "CareersHero": {
-          "variants": {
-            "DineLuxCareersHero1": {
-              "tagline": "Careers",
-              "title": "Join Our Team",
-              "description": "We are looking for passionate people to join our growing team and grow your career with us.",
-              "bgImage": "/images/chef/sous-chef.jpg",
-              "btnText": "View Open Positions",
-              "btnLink": "#positions"
-            }
-          }
-        },
-        "EmployeeBenefits": {
-          "variants": {
-            "DineLuxBenefits1": {
-              "tagline": "Why DineLux",
-              "title": "Perks & Benefits",
-              "items": [
-                {
-                  "icon": "award",
-                  "title": "Growth",
-                  "description": "Training with award-winning chefs"
-                },
-                {
-                  "icon": "users",
-                  "title": "Great Team",
-                  "description": "A kind, ambitious crew"
-                },
-                {
-                  "icon": "gift",
-                  "title": "Benefits",
-                  "description": "Health cover & staff meals"
-                },
-                {
-                  "icon": "leaf",
-                  "title": "Balance",
-                  "description": "Fair shifts & paid leave"
-                }
-              ]
-            }
-          }
-        },
-        "OpenPositions": {
-          "variants": {
-            "DineLuxJobs1": {
-              "anchorId": "positions",
-              "tagline": "We're hiring",
-              "title": "Open Positions",
-              "applyText": "Apply",
-              "applyLink": "#apply",
-              "jobs": [
-                {
-                  "title": "Head Chef",
-                  "type": "Full-time",
-                  "location": "New York"
-                },
-                {
-                  "title": "Sous Chef",
-                  "type": "Full-time",
-                  "location": "New York"
-                },
-                {
-                  "title": "Restaurant Manager",
-                  "type": "Full-time",
-                  "location": "New York"
-                },
-                {
-                  "title": "Server / Waitstaff",
-                  "type": "Part-time",
-                  "location": "New York"
-                },
-                {
-                  "title": "Barista",
-                  "type": "Part-time",
-                  "location": "New York"
-                }
-              ]
-            }
-          }
-        },
-        "GiftCards": {
-          "variants": {
-            "DineLuxGiftCards1": {
-              "tagline": "Gift Cards",
-              "title": "Give the Gift of Great Dining",
-              "description": "Surprise your loved ones with a DineLux gift card. Valid for 12 months on dine-in and online orders.",
-              "amounts": [
-                25,
-                50,
-                100,
-                200
-              ],
-              "defaultAmount": 50,
-              "cardLabel": "Gift Card",
-              "amountLabel": "Choose amount",
-              "recipientPlaceholder": "Recipient name",
-              "messagePlaceholder": "Personal message (optional)",
-              "btnText": "Buy Gift Card",
-              "note": "Delivered instantly by email after checkout."
-            }
-          }
-        },
         "LegalContent": {
           "variants": {
             "DineLuxPrivacyContent1": {
@@ -2241,7 +1859,7 @@
                 },
                 {
                   "heading": "3. Cookies",
-                  "text": "Our website uses essential cookies to keep your cart and session working. Optional analytics cookies are only used with your consent."
+                  "text": "Our website uses essential cookies to keep the site working. Optional analytics cookies are only used with your consent."
                 },
                 {
                   "heading": "4. Data Sharing",
@@ -2289,184 +1907,14 @@
             }
           }
         },
-        "SitemapLinks": {
+        "Enquiry": {
           "variants": {
-            "DineLuxSitemapLinks1": {
-              "groups": [
-                {
-                  "title": "Quick Links",
-                  "links": [
-                    {
-                      "label": "Home",
-                      "url": "/"
-                    },
-                    {
-                      "label": "About",
-                      "url": "/about"
-                    },
-                    {
-                      "label": "Menu",
-                      "url": "/menu"
-                    },
-                    {
-                      "label": "Gallery",
-                      "url": "/gallery"
-                    },
-                    {
-                      "label": "Chef",
-                      "url": "/chef"
-                    },
-                    {
-                      "label": "Blog",
-                      "url": "/blog"
-                    },
-                    {
-                      "label": "Contact",
-                      "url": "/contact"
-                    }
-                  ]
-                },
-                {
-                  "title": "Our Services",
-                  "links": [
-                    {
-                      "label": "Order Online",
-                      "url": "/order-online"
-                    },
-                    {
-                      "label": "Special Offers",
-                      "url": "/offers"
-                    },
-                    {
-                      "label": "Our Team",
-                      "url": "/team"
-                    },
-                    {
-                      "label": "Testimonials",
-                      "url": "/testimonials"
-                    },
-                    {
-                      "label": "Events",
-                      "url": "/events"
-                    },
-                    {
-                      "label": "Private Dining",
-                      "url": "/private-dining"
-                    },
-                    {
-                      "label": "Gift Cards",
-                      "url": "/gift-cards"
-                    },
-                    {
-                      "label": "Location / Map",
-                      "url": "/location"
-                    }
-                  ]
-                },
-                {
-                  "title": "More",
-                  "links": [
-                    {
-                      "label": "Careers",
-                      "url": "/careers"
-                    },
-                    {
-                      "label": "FAQ",
-                      "url": "/faq"
-                    },
-                    {
-                      "label": "Login / Register",
-                      "url": "/login"
-                    },
-                    {
-                      "label": "Cart",
-                      "url": "/cart"
-                    },
-                    {
-                      "label": "Sitemap",
-                      "url": "/sitemap-page"
-                    },
-                    {
-                      "label": "Reservation",
-                      "url": "/reservation"
-                    },
-                    {
-                      "label": "Privacy Policy",
-                      "url": "/privacy-policy"
-                    },
-                    {
-                      "label": "Terms & Conditions",
-                      "url": "/terms"
-                    }
-                  ]
-                }
-              ],
-              "blogGroupTitle": "Blog Posts"
-            }
-          }
-        },
-        "AuthForm": {
-          "variants": {
-            "DineLuxAuth1": {
-              "bgImage": "/images/common/dining-room.jpg",
-              "sideImage": "/images/home/hero-dish.jpg",
-              "promoText": "Members get 10% off every order.",
-              "login": {
-                "tab": "Login",
-                "title": "Welcome Back",
-                "subtitle": "Login to your account",
-                "submitText": "Login",
-                "rememberText": "Remember me",
-                "forgotText": "Forgot password?",
-                "switchText": "Don't have an account?",
-                "switchLabel": "Register",
-                "successMessage": "Logged in (demo)"
-              },
-              "register": {
-                "tab": "Register",
-                "title": "Create Account",
-                "subtitle": "Join DineLux for exclusive offers",
-                "submitText": "Register",
-                "agreeText": "I agree to the Terms and Privacy Policy",
-                "switchText": "Already have an account?",
-                "switchLabel": "Login",
-                "successMessage": "Account created (demo)"
-              }
-            }
-          }
-        },
-        "Cart": {
-          "variants": {
-            "DineLuxCart1": {
-              "title": "Your Cart",
-              "subtitle": "Your selected items",
-              "checkoutTitle": "Checkout",
-              "checkoutSubtitle": "Delivery details",
-              "emptyTitle": "Your cart is empty",
-              "emptyText": "Add some delicious dishes to get started.",
-              "emptyBtnText": "Browse Menu",
-              "emptyBtnLink": "/order-online",
-              "continueText": "← Continue shopping",
-              "continueLink": "/order-online",
-              "summaryTitle": "Order Summary",
-              "couponPlaceholder": "Coupon (try DINE20)",
-              "coupons": {
-                "DINE20": 0.2,
-                "WELCOME10": 0.1
-              },
-              "taxRate": 0.05,
-              "deliveryFee": 4.99,
-              "freeDeliveryMin": 40,
-              "freeDeliveryText": "Free delivery on orders over $40",
-              "paymentMethods": [
-                "Cash on Delivery",
-                "Card on Delivery",
-                "UPI on Delivery"
-              ],
-              "successTitle": "Order Placed!",
-              "successText": "Thank you! Your food is being prepared and will arrive in about 45 minutes.",
-              "successBtnText": "Back to Menu",
-              "successBtnLink": "/menu"
+            "DineLuxEnquiry1": {
+              "tagline": "Enquiry",
+              "title": "Send us an enquiry",
+              "description": "Tell us what you'd like and our team will get back to you shortly.",
+              "subjectValue": "Product Enquiry",
+              "messageTemplate": "Hi, I would like to know more about: {product}"
             }
           }
         }

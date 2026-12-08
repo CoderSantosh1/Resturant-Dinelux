@@ -1,8 +1,8 @@
 "use client";
-import { useCart } from "@/components/common/Cart/CartContext";
+import { useEnquiry } from "@/components/common/Enquiry/EnquiryContext";
 
 export default function CopyCode({ code }: { code: string }) {
-  const { notify } = useCart();
+  const { notify } = useEnquiry();
   return (
     <button
       onClick={() => { navigator.clipboard?.writeText(code); notify(`Code ${code} copied`); }}

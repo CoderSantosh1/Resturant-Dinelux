@@ -1,9 +1,8 @@
 "use client";
 import { useState } from "react";
 import type { MenuCatalogData } from "@/type/section";
-import { useCart } from "@/components/common/Cart/CartContext";
 import Img from "./Img";
-import { Plus } from "./Icons";
+import EnquireButton from "./EnquireButton";
 
 type Props = { catalog: MenuCatalogData; limit?: number; showFilter?: boolean; showSearch?: boolean };
 
@@ -11,7 +10,6 @@ export default function MenuGrid({ catalog, limit, showFilter = true, showSearch
   const all = catalog.categories[0];
   const [cat, setCat] = useState(all);
   const [q, setQ] = useState("");
-  const { add } = useCart();
   let list = catalog.items.filter((m) => (cat === all || m.category === cat) && m.name.toLowerCase().includes(q.toLowerCase()));
   if (limit) list = list.slice(0, limit);
 
@@ -41,7 +39,7 @@ export default function MenuGrid({ catalog, limit, showFilter = true, showSearch
               <p className="mt-1 line-clamp-2 text-sm text-cream/55">{m.description}</p>
               <div className="mt-4 flex items-center justify-between">
                 <span className="text-lg font-semibold text-gold">{catalog.currency}{m.price.toFixed(2)}</span>
-                <button onClick={() => add({ id: m.id, name: m.name, price: m.price, img: m.image })} aria-label={`Add ${m.name} to cart`} className="grid h-10 w-10 place-items-center rounded-full border border-gold/50 text-gold transition hover:bg-gold hover:text-ink"><Plus /></button>
+                <EnquireButton product={m.name} label={catalog.enquireText} />
               </div>
             </div>
           </article>

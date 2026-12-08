@@ -13,7 +13,7 @@ export default function Team() {
     <>
       <PageBanner data={sections.PageBanner.variants.DineLuxTeamPageBanner1} />
       <TeamsGridSection data={sections.TeamMembers.variants.DineLuxTeamGrid1} social={data.common.Footer.variants.DineLuxFooter1.contact.social} />
-      <CtaBanner data={sections.CtaBanner.variants.DineLuxCareersCta1} />
+      <CtaBanner data={sections.CtaBanner.variants.CtaBanner} />
     </>
   );
 }
