@@ -152,3 +152,12 @@ body {
 @media (prefers-reduced-motion: reduce) {
   .stagger > *, .animate-fade-up, .animate-floaty { animation: none !important; }
 }
+/* Hide horizontal scrollbar */
+.scrollbar-none {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
