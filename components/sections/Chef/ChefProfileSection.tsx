@@ -7,11 +7,11 @@ export default function ChefProfileSection({ data }: { data: ChefProfileData }) 
   return (
     <>
       <section className="relative overflow-hidden pt-24">
-        <Img src={data.bgImage} alt="" className="absolute inset-0 h-full w-full object-cover opacity-25" />
-        <div className="absolute inset-0 bg-gradient-to-r from-ink via-ink/90 to-ink/60" />
+        <Img src={data.bgImage} alt="" className="absolute inset-0 h-full w-full object-cover" />
+        <div className="absolute inset-0 bg-gradient-to-r from-ink/30 via-ink/40 to-ink/75" />
         <div className="container-x relative grid items-center gap-10 py-16 lg:grid-cols-2">
           <Img src={data.image} alt={data.imageAlt} className="mx-auto aspect-[4/5] w-full max-w-md rounded-3xl object-cover shadow-2xl" />
-          <div className="animate-fade-up text-center lg:text-left">
+          <div className="stagger text-shadow text-center lg:text-left">
             <p className="eyebrow">{data.tagline}</p>
             <h1 className="mt-3 font-serif text-5xl font-bold text-cream sm:text-6xl">{data.title}</h1>
             <p className="mt-2 text-gold">{data.subtitle}</p>

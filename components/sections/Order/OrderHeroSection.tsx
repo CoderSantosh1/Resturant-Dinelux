@@ -7,7 +7,7 @@ export default function OrderHeroSection({ data }: { data: OrderHeroData }) {
   return (
     <section className="relative overflow-hidden pt-24">
       <div className="container-x grid items-center gap-10 py-12 lg:grid-cols-2">
-        <div className="animate-fade-up text-center lg:text-left">
+        <div className="stagger text-center lg:text-left">
           <p className="eyebrow">{data.tagline}</p>
           <h1 className="mt-3 font-serif text-5xl font-bold text-cream sm:text-6xl">{data.title}</h1>
           <p className="mt-2 text-xl text-gold">{data.subtitle}</p>

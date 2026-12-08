@@ -82,3 +82,73 @@ body {
 .animate-floaty {
   animation: floaty 6s ease-in-out infinite;
 }
+
+/* ---------------- animations ---------------- */
+
+.text-shadow {
+  text-shadow: 0 2px 18px rgba(0, 0, 0, 0.55);
+}
+
+/* Hero / page banners: content rises in one line after another on load. */
+.stagger > * {
+  animation: fadeUp 0.9s cubic-bezier(0.2, 0.65, 0.3, 1) both;
+}
+.stagger > :nth-child(2) { animation-delay: 0.12s; }
+.stagger > :nth-child(3) { animation-delay: 0.24s; }
+.stagger > :nth-child(4) { animation-delay: 0.36s; }
+.stagger > :nth-child(5) { animation-delay: 0.48s; }
+.stagger > :nth-child(6) { animation-delay: 0.6s; }
+.stagger > :nth-child(n + 7) { animation-delay: 0.72s; }
+
+/* Slow "Ken Burns" zoom on the hero / banner background photo. */
+@keyframes kenBurns {
+  from { transform: scale(1.15); }
+  to { transform: scale(1); }
+}
+.anim-ready main > section:has(.stagger) > img:first-child {
+  animation: kenBurns 9s cubic-bezier(0.2, 0.6, 0.3, 1) both;
+}
+
+/* Scroll reveal (set up by components/common/Animations/ScrollAnimations.tsx). */
+@keyframes animShow {
+  to { opacity: 1; }
+}
+/* Hide a section only until its animations are set up; shows anyway after 2.5s if scripts fail. */
+.anim-ready main > section:not(:has(.stagger)):not(.anim-init) {
+  opacity: 0;
+  animation: animShow 0s 2.5s forwards;
+}
+
+.anim-ready [data-anim] {
+  opacity: 0;
+  transition:
+    opacity 0.9s cubic-bezier(0.2, 0.65, 0.3, 1) var(--d, 0ms),
+    transform 1s cubic-bezier(0.2, 0.65, 0.3, 1) var(--d, 0ms),
+    filter 1s ease var(--d, 0ms);
+}
+.anim-ready [data-anim="up"] { transform: translateY(44px); }
+.anim-ready [data-anim="left"] { transform: translateX(-70px); }
+.anim-ready [data-anim="right"] { transform: translateX(70px); }
+.anim-ready [data-anim="zoom"] { transform: scale(0.88); filter: blur(6px); }
+/* Phones: no sideways slides, so the page never gets wider than the screen. */
+@media (max-width: 767px) {
+  .anim-ready [data-anim="left"],
+  .anim-ready [data-anim="right"] { transform: translateY(44px); }
+}
+.anim-ready [data-anim].in-view {
+  opacity: 1;
+  transform: none;
+  filter: none;
+}
+
+.anim-ready [data-zoom] {
+  transform: scale(1.18);
+  transition: transform 1.6s cubic-bezier(0.2, 0.65, 0.3, 1);
+}
+.anim-ready [data-zoom].in-view {
+  transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .stagger > *, .animate-fade-up, .animate-floaty { animation: none !important; }
+}

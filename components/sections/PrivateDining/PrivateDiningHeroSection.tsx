@@ -5,8 +5,8 @@ export default function PrivateDiningHeroSection({ data }: { data: HeroSimpleDat
   return (
     <section className="relative flex min-h-[80vh] items-center overflow-hidden pt-20">
       <Img src={data.bgImage} alt="" className="absolute inset-0 h-full w-full object-cover" />
-      <div className="absolute inset-0 bg-gradient-to-r from-ink via-ink/80 to-transparent" />
-      <div className="container-x relative animate-fade-up">
+      <div className="absolute inset-0 bg-gradient-to-r from-ink/75 via-ink/25 to-transparent" />
+      <div className="container-x relative stagger text-shadow">
         <p className="eyebrow">{data.tagline}</p>
         <h1 className="mt-3 font-serif text-5xl font-bold text-cream sm:text-6xl">{data.title}</h1>
         {data.subtitle && <p className="mt-2 text-xl text-gold">{data.subtitle}</p>}

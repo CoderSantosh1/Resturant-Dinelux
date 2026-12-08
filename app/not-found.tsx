@@ -12,9 +12,9 @@ export default function NotFound() {
   const d = notFoundData;
   return (
     <section className="relative flex min-h-[100svh] items-center justify-center overflow-hidden px-4 pt-20 text-center">
-      <Img src={d.bgImage} alt="" className="absolute inset-0 h-full w-full object-cover opacity-25" />
-      <div className="absolute inset-0 bg-gradient-to-b from-ink/60 to-ink" />
-      <div className="relative animate-fade-up">
+      <Img src={d.bgImage} alt="" className="absolute inset-0 h-full w-full object-cover" />
+      <div className="absolute inset-0 bg-ink/45" />
+      <div className="relative stagger text-shadow">
         <p className="font-serif text-[7rem] font-bold leading-none text-gold sm:text-[10rem]">{d.code}</p>
         <h1 className="font-serif text-3xl text-cream sm:text-4xl">{d.title}</h1>
         <p className="mx-auto mt-4 max-w-md text-cream/60">{d.description}</p>

@@ -6,10 +6,10 @@ export default function HomeHero({ data }: { data: HomeHeroData }) {
   return (
     <section className="relative flex min-h-[100svh] items-center justify-center overflow-hidden text-center">
       <Img src={data.bgImage} alt={data.bgImageAlt} className="absolute inset-0 h-full w-full scale-105 object-cover" />
-      <div className="absolute inset-0 bg-ink/60" />
-      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,transparent_0%,rgba(11,9,6,0.85)_75%)]" />
+      <div className="absolute inset-0 bg-ink/20" />
+      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(11,9,6,0.45)_0%,transparent_70%)]" />
 
-      <div className="container-x relative animate-fade-up px-6">
+      <div className="container-x relative stagger text-shadow px-6">
         <p className="eyebrow">{data.tagline}</p>
         <h1 className="mx-auto mt-5 max-w-4xl font-serif text-5xl font-bold leading-[1.05] text-cream sm:text-7xl lg:text-8xl">
           {data.titleLine1} <span className="block italic text-gold">{data.titleLine2}</span>

@@ -6,9 +6,9 @@ import { Clock, Phone, Pin } from "@/components/ui/Icons";
 export default function ReservationFormSection({ data, contact }: { data: ReservationData; contact: ContactData }) {
   return (
     <section className="relative min-h-screen pt-28 pb-20">
-      <Img src={data.bgImage} alt="" className="absolute inset-0 h-full w-full object-cover opacity-20" />
-      <div className="absolute inset-0 bg-gradient-to-b from-ink/80 to-ink" />
-      <div className="container-x relative grid gap-8 lg:grid-cols-5">
+      <Img src={data.bgImage} alt="" className="absolute inset-0 h-full w-full object-cover" />
+      <div className="absolute inset-0 bg-gradient-to-b from-ink/30 via-ink/20 to-ink/70" />
+      <div className="container-x relative stagger grid gap-8 lg:grid-cols-5">
         <div className="rounded-3xl bg-cream p-6 text-ink shadow-2xl sm:p-10 lg:col-span-3">
           <p className="eyebrow !text-gold-dark">{data.tagline}</p>
           <h1 className="mt-2 font-serif text-4xl font-bold sm:text-5xl">{data.title}</h1>
