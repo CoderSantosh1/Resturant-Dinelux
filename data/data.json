@@ -48,24 +48,8 @@
               "dropdown": true,
               "dropdownItems": [
                 {
-                  "label": "Order Online",
-                  "url": "/order-online"
-                },
-                {
-                  "label": "Special Offers",
-                  "url": "/offers"
-                },
-                {
-                  "label": "Our Team",
-                  "url": "/team"
-                },
-                {
                   "label": "Testimonials",
                   "url": "/testimonials"
-                },
-                {
-                  "label": "Private Dining",
-                  "url": "/private-dining"
                 },
                 {
                   "label": "Location / Map",
