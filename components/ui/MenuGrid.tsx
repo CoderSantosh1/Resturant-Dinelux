@@ -10,6 +10,7 @@ export default function MenuGrid({ catalog, limit, showFilter = true, showSearch
   const all = catalog.categories[0];
   const [cat, setCat] = useState(all);
   const [q, setQ] = useState("");
+  
   let list = catalog.items.filter((m) => (cat === all || m.category === cat) && m.name.toLowerCase().includes(q.toLowerCase()));
   if (limit) list = list.slice(0, limit);
 
@@ -18,7 +19,7 @@ export default function MenuGrid({ catalog, limit, showFilter = true, showSearch
       {(showFilter || showSearch) && (
         <div className="mb-8 flex flex-col items-center gap-4">
           {showFilter && (
-            <div className="flex max-w-full gap-2 overflow-x-auto pb-1">
+           <div className="flex max-w-full gap-2 overflow-x-auto pb-1 scrollbar-none">
               {catalog.categories.map((c) => (
                 <button key={c} onClick={() => setCat(c)} className={`shrink-0 rounded-full border px-5 py-2 text-sm transition ${cat === c ? "border-gold bg-gold text-ink" : "border-white/15 text-cream/80 hover:border-gold hover:text-gold"}`}>{c}</button>
               ))}
