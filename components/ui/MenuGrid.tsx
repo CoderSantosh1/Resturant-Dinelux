@@ -1,5 +1,6 @@
 "use client";
 import { useState } from "react";
+import Link from "next/link";
 import type { MenuCatalogData } from "@/type/section";
 import Img from "./Img";
 import EnquireButton from "./EnquireButton";
@@ -21,7 +22,7 @@ export default function MenuGrid({ catalog, limit, showFilter = true, showSearch
           {showFilter && (
            <div className="flex max-w-full gap-2 overflow-x-auto pb-1 scrollbar-none">
               {catalog.categories.map((c) => (
-                <button key={c} onClick={() => setCat(c)} className={`shrink-0 rounded-full border px-5 py-2 text-sm transition ${cat === c ? "border-gold bg-gold text-ink" : "border-white/15 text-cream/80 hover:border-gold hover:text-gold"}`}>{c}</button>
+                <button key={c} onClick={() => setCat(c)} className={`shrink-0 rounded-full border px-5 py-2 text-sm transition ${cat === c ? "border-gold bg-gold text-ink" : "border-line text-ink/80 hover:border-gold hover:text-gold-dark"}`}>{c}</button>
               ))}
             </div>
           )}
@@ -30,22 +31,23 @@ export default function MenuGrid({ catalog, limit, showFilter = true, showSearch
       )}
       <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
         {list.map((m) => (
-          <article key={m.id} className="group card-dark overflow-hidden transition hover:-translate-y-1 hover:border-gold/40">
-            <div className="relative aspect-[4/3] overflow-hidden">
+          <article key={m.id} className="group card overflow-hidden transition hover:-translate-y-1 hover:border-gold/40">
+            <Link href={`/menu/${m.slug}`} aria-label={m.name} className="relative block aspect-[4/3] overflow-hidden">
               <Img src={m.image} alt={m.imageAlt} className="h-full w-full object-cover transition duration-500 group-hover:scale-110" />
-              <span className="absolute left-3 top-3 rounded-full bg-ink/80 px-3 py-1 text-[11px] text-gold">{m.category}</span>
-            </div>
+              <span className="absolute left-3 top-3 rounded-full bg-card/90 px-3 py-1 text-[11px] font-medium text-gold-dark shadow-sm">{m.category}</span>
+            </Link>
             <div className="p-5">
-              <h3 className="font-serif text-xl text-cream">{m.name}</h3>
-              <p className="mt-1 line-clamp-2 text-sm text-cream/55">{m.description}</p>
+              <h3 className="font-serif text-xl text-ink"><Link href={`/menu/${m.slug}`} className="hover:text-gold-dark">{m.name}</Link></h3>
+              <p className="mt-1 line-clamp-2 text-sm text-ink/65">{m.description}</p>
               <div className="mt-4 flex items-center justify-between">
-                <span className="text-lg font-semibold text-gold">{catalog.currency}{m.price.toFixed(2)}</span>
+                {/* <span className="text-lg font-semibold text-gold-dark">{catalog.currency}{m.price.toFixed(2)}</span> */}
+                <Link href={`/menu/${m.slug}`} className="text-sm font-medium text-gold-dark hover:underline">{catalog.viewText} →</Link>
                 <EnquireButton product={m.name} label={catalog.enquireText} />
               </div>
             </div>
           </article>
         ))}
-        {list.length === 0 && <p className="col-span-full text-center text-cream/60">{catalog.emptyText}</p>}
+        {list.length === 0 && <p className="col-span-full text-center text-ink/70">{catalog.emptyText}</p>}
       </div>
     </div>
   );

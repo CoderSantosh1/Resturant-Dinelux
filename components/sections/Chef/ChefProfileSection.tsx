@@ -8,15 +8,15 @@ export default function ChefProfileSection({ data }: { data: ChefProfileData }) 
     <>
       <section className="relative overflow-hidden pt-24">
         <Img src={data.bgImage} alt="" className="absolute inset-0 h-full w-full object-cover" />
-        <div className="absolute inset-0 bg-gradient-to-r from-ink/30 via-ink/40 to-ink/75" />
+        <div className="absolute inset-0 bg-gradient-to-l from-paper via-paper/85 to-paper/40" />
         <div className="container-x relative grid items-center gap-10 py-16 lg:grid-cols-2">
           <Img src={data.image} alt={data.imageAlt} className="mx-auto aspect-[4/5] w-full max-w-md rounded-3xl object-cover shadow-2xl" />
-          <div className="stagger text-shadow text-center lg:text-left">
+          <div className="stagger text-center lg:text-left">
             <p className="eyebrow">{data.tagline}</p>
-            <h1 className="mt-3 font-serif text-5xl font-bold text-cream sm:text-6xl">{data.title}</h1>
-            <p className="mt-2 text-gold">{data.subtitle}</p>
-            <p className="mx-auto mt-6 max-w-lg leading-relaxed text-cream/70 lg:mx-0">{data.description}</p>
-            <p className="mt-6 font-script text-5xl text-gold">{data.signature}</p>
+            <h1 className="mt-3 font-serif text-5xl font-bold text-ink sm:text-6xl">{data.title}</h1>
+            <p className="mt-2 text-gold-dark">{data.subtitle}</p>
+            <p className="mx-auto mt-6 max-w-lg leading-relaxed text-ink/75 lg:mx-0">{data.description}</p>
+            <p className="mt-6 font-script text-5xl text-gold-dark">{data.signature}</p>
             <div className="mt-6 flex justify-center gap-3 lg:justify-start">
               <SocialLinks items={data.social} className="grid h-10 w-10 place-items-center rounded-full bg-gold text-ink hover:bg-gold-light" />
             </div>
@@ -27,7 +27,7 @@ export default function ChefProfileSection({ data }: { data: ChefProfileData }) 
       <section className="container-x pt-20">
         <div className="grid gap-6 text-center sm:grid-cols-3">
           {data.stats.map((s) => (
-            <div key={s.label} className="card-dark p-8"><p className="font-serif text-4xl text-gold">{s.value}</p><p className="mt-2 text-sm text-cream/60">{s.label}</p></div>
+            <div key={s.label} className="card p-8"><p className="font-serif text-4xl text-gold-dark">{s.value}</p><p className="mt-2 text-sm text-ink/70">{s.label}</p></div>
           ))}
         </div>
       </section>

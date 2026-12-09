@@ -1,12 +1,16 @@
 @import "tailwindcss";
 
 @theme {
-  --color-gold: #d4a24c;
-  --color-gold-light: #ecc67e;
-  --color-gold-dark: #a87a2c;
-  --color-ink: #0b0906;
-  --color-coal: #15110c;
-  --color-char: #1e1811;
+  /* Light theme. Gold: buttons and accents; gold-dark: gold text on light backgrounds; gold-light: gold text on photos. */
+  --color-gold: #c9a254;
+  --color-gold-light: #e2c17c;
+  --color-gold-dark: #8f6f2e;
+  --color-ink: #24221c;
+  --color-body: #4a463c;
+  --color-paper: #f8f7f1;
+  --color-shell: #f1ebdf;
+  --color-card: #fffefa;
+  --color-line: #e8e1d3;
   --color-cream: #f7f0e3;
   --color-sand: #ece1cc;
   --font-serif: var(--font-playfair), Georgia, serif;
@@ -19,8 +23,8 @@ html {
 }
 
 body {
-  background: var(--color-ink);
-  color: #e9e2d6;
+  background: var(--color-paper);
+  color: var(--color-body);
   font-family: var(--font-sans);
   -webkit-font-smoothing: antialiased;
 }
@@ -35,19 +39,23 @@ body {
     @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
   }
   .btn-gold {
-    @apply inline-flex items-center justify-center gap-2 rounded-full bg-gold px-6 py-3 text-sm font-semibold text-ink shadow-lg shadow-gold/20 transition hover:bg-gold-light hover:-translate-y-0.5 active:translate-y-0;
+    @apply inline-flex items-center justify-center gap-2 rounded-full border border-gold-light/60 bg-gradient-to-b from-[#efcd7f] to-[#c4963f] px-6 py-3 text-sm font-semibold text-ink shadow-[0_0_22px_rgba(214,170,85,0.45)] transition hover:brightness-110 hover:-translate-y-0.5 active:translate-y-0;
   }
   .btn-outline {
-    @apply inline-flex items-center justify-center gap-2 rounded-full border border-gold/60 px-6 py-3 text-sm font-semibold text-gold transition hover:bg-gold hover:text-ink;
+    @apply inline-flex items-center justify-center gap-2 rounded-full border border-gold px-6 py-3 text-sm font-semibold text-gold-dark transition hover:bg-gold hover:text-ink;
+  }
+  /* Outline button for use on top of photos. */
+  .btn-outline-light {
+    @apply inline-flex items-center justify-center gap-2 rounded-full border border-white/70 px-6 py-3 text-sm font-semibold text-white backdrop-blur-sm transition hover:bg-white hover:text-ink;
   }
   .eyebrow {
-    @apply text-xs font-semibold uppercase tracking-[0.3em] text-gold;
+    @apply text-xs font-semibold uppercase tracking-[0.3em] text-gold-dark;
   }
-  .card-dark {
-    @apply rounded-2xl border border-white/10 bg-coal/80 backdrop-blur;
+  .card {
+    @apply rounded-2xl border border-line bg-card shadow-sm;
   }
   .input {
-    @apply w-full rounded-xl border border-white/10 bg-white/5 px-4 py-3 text-sm text-cream placeholder:text-white/40 outline-none transition focus:border-gold focus:ring-2 focus:ring-gold/30;
+    @apply w-full rounded-xl border border-line bg-white px-4 py-3 text-sm text-ink placeholder:text-ink/40 outline-none transition focus:border-gold focus:ring-2 focus:ring-gold/30;
   }
   .input-light {
     @apply w-full rounded-xl border border-black/10 bg-white px-4 py-3 text-sm text-ink placeholder:text-black/40 outline-none transition focus:border-gold focus:ring-2 focus:ring-gold/30;
@@ -65,7 +73,7 @@ body {
 }
 
 .img-fallback {
-  background: radial-gradient(circle at 30% 30%, #3a2c1a, #120d08);
+  background: radial-gradient(circle at 30% 30%, #efe6d4, #e0d3ba);
 }
 
 @keyframes fadeUp {

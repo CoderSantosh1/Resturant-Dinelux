@@ -58,6 +58,31 @@
                 {
                   "label": "FAQ",
                   "url": "/faq"
+                },
+                {
+                  "label": "Drinks & Wine",
+                  "url": "/drinks"
+                },
+                {
+                  "label": "Set Menus",
+                  "url": "/set-menus"
+                },
+                
+                {
+                  "label": "Our Ingredients",
+                  "url": "/our-ingredients"
+                },
+                {
+                  "label": "Awards & Press",
+                  "url": "/awards-press"
+                },
+                {
+                  "label": "Catering",
+                  "url": "/catering"
+                },
+                {
+                  "label": "Celebrations",
+                  "url": "/celebrations"
                 }
               ]
             }
@@ -154,6 +179,10 @@
             {
               "label": "FAQ",
               "url": "/faq"
+            },
+            {
+              "label": "Cookie Policy",
+              "url": "/cookie-policy"
             }
           ]
         }
@@ -256,7 +285,7 @@
                 },
                 {
                   "key": "CtaBanner",
-                  "component": "DineLuxOrderCta1"
+                  "component": "DineLuxMenuCta1"
                 }
               ]
             },
@@ -289,30 +318,6 @@
                 {
                   "key": "ReservationForm",
                   "component": "DineLuxReservation1"
-                }
-              ]
-            },
-            "order-online": {
-              "components": [
-                {
-                  "key": "OrderHero",
-                  "component": "DineLuxOrderHero1"
-                },
-                {
-                  "key": "MenuShowcase",
-                  "component": "DineLuxOrderMenu1"
-                }
-              ]
-            },
-            "offers": {
-              "components": [
-                {
-                  "key": "PageBanner",
-                  "component": "DineLuxOffersPageBanner1"
-                },
-                {
-                  "key": "OffersGrid",
-                  "component": "DineLuxOffers1"
                 }
               ]
             },
@@ -381,38 +386,6 @@
                 }
               ]
             },
-            "team": {
-              "components": [
-                {
-                  "key": "PageBanner",
-                  "component": "DineLuxTeamPageBanner1"
-                },
-                {
-                  "key": "TeamMembers",
-                  "component": "DineLuxTeamGrid1"
-                },
-                {
-                  "key": "CtaBanner",
-                  "component": "CtaBanner"
-                }
-              ]
-            },
-            "private-dining": {
-              "components": [
-                {
-                  "key": "PrivateDiningHero",
-                  "component": "DineLuxPrivateHero1"
-                },
-                {
-                  "key": "RoomsGrid",
-                  "component": "DineLuxRooms1"
-                },
-                {
-                  "key": "FormSection",
-                  "component": "DineLuxPrivateEnquiry1"
-                }
-              ]
-            },
             "location": {
               "components": [
                 {
@@ -452,6 +425,163 @@
                   "component": "DineLuxTermsContent1"
                 }
               ]
+            },
+            "menu-detail": {
+              "expand": "MenuCatalog.items",
+              "components": [
+                {
+                  "key": "DishDetail",
+                  "component": "DineLuxDishDetail1"
+                }
+              ]
+            },
+            "drinks": {
+              "components": [
+                {
+                  "key": "PageBanner",
+                  "component": "DineLuxDrinksPageBanner1"
+                },
+                {
+                  "key": "DrinksMenu",
+                  "component": "DineLuxDrinks1"
+                },
+                {
+                  "key": "CtaBanner",
+                  "component": "CtaBanner"
+                }
+              ]
+            },
+            "set-menus": {
+              "components": [
+                {
+                  "key": "PageBanner",
+                  "component": "DineLuxSetMenusPageBanner1"
+                },
+                {
+                  "key": "SetMenus",
+                  "component": "DineLuxSetMenus1"
+                },
+                {
+                  "key": "CtaBanner",
+                  "component": "CtaBanner"
+                }
+              ]
+            },
+            "dietary-info": {
+              "components": [
+                {
+                  "key": "PageBanner",
+                  "component": "DineLuxDietaryPageBanner1"
+                },
+                {
+                  "key": "DietaryInfo",
+                  "component": "DineLuxDietary1"
+                }
+              ]
+            },
+            "our-ingredients": {
+              "components": [
+                {
+                  "key": "PageBanner",
+                  "component": "DineLuxIngredientsPageBanner1"
+                },
+                {
+                  "key": "AboutStory",
+                  "component": "DineLuxIngredientsStory1"
+                },
+                {
+                  "key": "CompanyValues",
+                  "component": "DineLuxIngredientSources1"
+                },
+                {
+                  "key": "ProcessSteps",
+                  "component": "DineLuxFarmSteps1"
+                },
+                {
+                  "key": "CtaBanner",
+                  "component": "CtaBanner"
+                }
+              ]
+            },
+            "awards-press": {
+              "components": [
+                {
+                  "key": "PageBanner",
+                  "component": "DineLuxAwardsPageBanner1"
+                },
+                {
+                  "key": "AwardsList",
+                  "component": "DineLuxAwards1"
+                },
+                {
+                  "key": "PressQuotes",
+                  "component": "DineLuxPress1"
+                },
+                {
+                  "key": "CtaBanner",
+                  "component": "CtaBanner"
+                }
+              ]
+            },
+            "catering": {
+              "components": [
+                {
+                  "key": "PageBanner",
+                  "component": "DineLuxCateringPageBanner1"
+                },
+                {
+                  "key": "AboutStory",
+                  "component": "DineLuxCateringIntro1"
+                },
+                {
+                  "key": "CateringPackages",
+                  "component": "DineLuxCateringPackages1"
+                },
+                {
+                  "key": "ProcessSteps",
+                  "component": "DineLuxCateringSteps1"
+                },
+                {
+                  "key": "FormSection",
+                  "component": "DineLuxCateringForm1"
+                }
+              ]
+            },
+            "celebrations": {
+              "components": [
+                {
+                  "key": "PageBanner",
+                  "component": "DineLuxCelebrationsPageBanner1"
+                },
+                {
+                  "key": "Occasions",
+                  "component": "DineLuxCelebrations1"
+                },
+                {
+                  "key": "FormSection",
+                  "component": "DineLuxCelebrationForm1"
+                }
+              ]
+            },
+            "thank-you": {
+              "components": [
+                {
+                  "key": "ThankYou",
+                  "component": "DineLuxThankYou1"
+                }
+              ]
+            },
+            "cookie-policy": {
+              "components": [
+                {
+                  "key": "PageBanner",
+                  "component": "DineLuxCookiePageBanner1"
+                },
+                {
+                  "key": "LegalContent",
+                  "component": "DineLuxCookieContent1"
+                }
+              ]
             }
           }
         }
@@ -466,11 +596,11 @@
               "btnLink": "/reservation",
               "bgImage": "/images/common/dining-room.jpg"
             },
-            "DineLuxOrderCta1": {
-              "title": "Prefer to eat at home?",
-              "description": "Order online and enjoy DineLux wherever you are.",
-              "btnText": "Order Online",
-              "btnLink": "/order-online",
+            "DineLuxMenuCta1": {
+              "title": "Loved what you see?",
+              "description": "Book your table and enjoy these dishes fresh from our kitchen.",
+              "btnText": "Reserve a Table",
+              "btnLink": "/reservation",
               "bgImage": "/images/common/dining-room.jpg"
             }
           }
@@ -478,16 +608,16 @@
         "Banner": {
           "variants": {
             "DineLuxBanner1": {
-              "tagline": "Fine Dining · New York",
-              "titleLine1": "Eat Well ",
-              "titleLine2": "Live Better",
-              "description": "Seasonal plates, crafted with passion.",
-              "bgImage": "/images/home/hero-bg.jpg",
-              "bgImageAlt": "DineLux dining room",
-              "primaryBtnText": "Reserve a Table",
-              "primaryBtnLink": "/reservation",
-              "secondaryBtnText": "View Menu",
-              "secondaryBtnLink": "/menu"
+              "tagline": "Fine Dining ◆ New York",
+              "titleLine1": "Crafting Flavors,",
+              "titleLine2": "Inspiring Memories.",
+              "description": "An unforgettable culinary journey of seasonal ingredients, artisanal craft, and modern luxury.",
+              "bgImage": "/images/home/hero-restaurant.webp",
+              "bgImageAlt": "DineLux dining room with a plated dish and white wine on a marble table",
+              "primaryBtnText": "Explore Menu",
+              "primaryBtnLink": "/menu",
+              "secondaryBtnText": "Book a Table",
+              "secondaryBtnLink": "/reservation"
             }
           }
         },
@@ -559,6 +689,54 @@
                   "label": "Customer Rating"
                 }
               ]
+            },
+            "DineLuxIngredientsStory1": {
+              "tagline": "Farm to table",
+              "title": "Great food starts long before the kitchen",
+              "paragraphs": [
+                "We buy from farmers, fishermen and growers we know by name. Most of our produce travels less than 100 miles to reach your plate.",
+                "Our menu changes with the seasons, so every ingredient is picked at its best and cooked the same day it arrives."
+              ],
+              "image": "/images/menu/garden-salad.jpg",
+              "imageAlt": "Fresh seasonal salad",
+              "stats": [
+                {
+                  "value": "25+",
+                  "label": "Local farms"
+                },
+                {
+                  "value": "100 mi",
+                  "label": "Average distance"
+                },
+                {
+                  "value": "Daily",
+                  "label": "Fresh deliveries"
+                }
+              ]
+            },
+            "DineLuxCateringIntro1": {
+              "tagline": "DineLux at your venue",
+              "title": "Our kitchen, at your event",
+              "paragraphs": [
+                "From office lunches to garden weddings, we bring the DineLux experience to you, with the same chefs and the same ingredients.",
+                "Every menu is planned with you, and our team handles cooking, serving and clean-up."
+              ],
+              "image": "/images/gallery/gallery-06.jpg",
+              "imageAlt": "Catering spread prepared by DineLux",
+              "stats": [
+                {
+                  "value": "20–500",
+                  "label": "Guests"
+                },
+                {
+                  "value": "300+",
+                  "label": "Events served"
+                },
+                {
+                  "value": "4.9★",
+                  "label": "Client rating"
+                }
+              ]
             }
           }
         },
@@ -587,6 +765,32 @@
                   "icon": "star",
                   "title": "Consistency",
                   "description": "The same perfect dish, every time."
+                }
+              ]
+            },
+            "DineLuxIngredientSources1": {
+              "tagline": "Where it comes from",
+              "title": "Our Sources",
+              "items": [
+                {
+                  "icon": "leaf",
+                  "title": "Local Farms",
+                  "description": "Vegetables, herbs and greens picked the morning they arrive."
+                },
+                {
+                  "icon": "truck",
+                  "title": "Day-boat Fish",
+                  "description": "Line-caught fish delivered fresh from the coast every day."
+                },
+                {
+                  "icon": "award",
+                  "title": "Heritage Meat",
+                  "description": "Free-range, grass-fed meat from small farms we visit."
+                },
+                {
+                  "icon": "shield",
+                  "title": "Honest Pantry",
+                  "description": "Organic flour, olive oil and spices with no shortcuts."
                 }
               ]
             }
@@ -643,7 +847,23 @@
                   "category": "Main Course",
                   "description": "Atlantic salmon, lemon butter, charred greens.",
                   "image": "/images/menu/grilled-salmon.jpg",
-                  "imageAlt": "Grilled Salmon"
+                  "imageAlt": "Grilled Salmon",
+                  "slug": "grilled-salmon",
+                  "ingredients": [
+                    "Atlantic salmon fillet",
+                    "Lemon & herb butter",
+                    "Charred tenderstem broccoli",
+                    "Sea salt & cracked pepper",
+                    "Micro herbs"
+                  ],
+                  "dietary": [
+                    "GF",
+                    "NF"
+                  ],
+                  "allergens": [
+                    "Fish",
+                    "Dairy"
+                  ]
                 },
                 {
                   "id": 2,
@@ -652,7 +872,24 @@
                   "category": "Main Course",
                   "description": "Hand-rolled fettuccine in a silky parmesan cream.",
                   "image": "/images/menu/pasta-alfredo.jpg",
-                  "imageAlt": "Pasta Alfredo"
+                  "imageAlt": "Pasta Alfredo",
+                  "slug": "pasta-alfredo",
+                  "ingredients": [
+                    "Hand-rolled fettuccine",
+                    "Aged parmesan",
+                    "Fresh cream",
+                    "Garlic & butter",
+                    "Cracked black pepper"
+                  ],
+                  "dietary": [
+                    "V",
+                    "NF"
+                  ],
+                  "allergens": [
+                    "Gluten",
+                    "Dairy",
+                    "Egg"
+                  ]
                 },
                 {
                   "id": 3,
@@ -661,7 +898,22 @@
                   "category": "Main Course",
                   "description": "Fragrant basmati, saffron and slow-cooked chicken.",
                   "image": "/images/menu/chicken-biryani.jpg",
-                  "imageAlt": "Chicken Biryani"
+                  "imageAlt": "Chicken Biryani",
+                  "slug": "chicken-biryani",
+                  "ingredients": [
+                    "Aged basmati rice",
+                    "Slow-cooked chicken",
+                    "Saffron & rose water",
+                    "Whole spices",
+                    "Crispy onions & mint"
+                  ],
+                  "dietary": [
+                    "GF",
+                    "NF"
+                  ],
+                  "allergens": [
+                    "Dairy"
+                  ]
                 },
                 {
                   "id": 4,
@@ -670,7 +922,21 @@
                   "category": "Main Course",
                   "description": "Dry-aged ribeye with rosemary jus and fries.",
                   "image": "/images/menu/ribeye-steak.jpg",
-                  "imageAlt": "Ribeye Steak"
+                  "imageAlt": "Ribeye Steak",
+                  "slug": "ribeye-steak",
+                  "ingredients": [
+                    "28-day dry-aged ribeye",
+                    "Rosemary jus",
+                    "Hand-cut fries",
+                    "Roasted garlic",
+                    "Watercress"
+                  ],
+                  "dietary": [
+                    "GF",
+                    "DF",
+                    "NF"
+                  ],
+                  "allergens": []
                 },
                 {
                   "id": 5,
@@ -679,7 +945,23 @@
                   "category": "Starters",
                   "description": "Seasonal leaves, avocado, citrus vinaigrette.",
                   "image": "/images/menu/garden-salad.jpg",
-                  "imageAlt": "Garden Salad"
+                  "imageAlt": "Garden Salad",
+                  "slug": "garden-salad",
+                  "ingredients": [
+                    "Seasonal leaves",
+                    "Avocado",
+                    "Cherry tomatoes",
+                    "Shaved radish",
+                    "Citrus vinaigrette"
+                  ],
+                  "dietary": [
+                    "VG",
+                    "V",
+                    "GF",
+                    "DF",
+                    "NF"
+                  ],
+                  "allergens": []
                 },
                 {
                   "id": 6,
@@ -688,7 +970,21 @@
                   "category": "Starters",
                   "description": "Charcoal-grilled skewers with mint chutney.",
                   "image": "/images/menu/smoky-skewers.jpg",
-                  "imageAlt": "Smoky Skewers"
+                  "imageAlt": "Smoky Skewers",
+                  "slug": "smoky-skewers",
+                  "ingredients": [
+                    "Marinated chicken thigh",
+                    "Charcoal-grilled peppers & onion",
+                    "Smoked paprika",
+                    "Mint chutney"
+                  ],
+                  "dietary": [
+                    "GF",
+                    "NF"
+                  ],
+                  "allergens": [
+                    "Dairy"
+                  ]
                 },
                 {
                   "id": 7,
@@ -697,7 +993,24 @@
                   "category": "Starters",
                   "description": "Quinoa, roasted veg, tahini and seeds.",
                   "image": "/images/menu/buddha-bowl.jpg",
-                  "imageAlt": "Buddha Bowl"
+                  "imageAlt": "Buddha Bowl",
+                  "slug": "buddha-bowl",
+                  "ingredients": [
+                    "Quinoa",
+                    "Roasted seasonal vegetables",
+                    "Chickpeas",
+                    "Tahini dressing",
+                    "Toasted seeds"
+                  ],
+                  "dietary": [
+                    "VG",
+                    "V",
+                    "GF",
+                    "DF"
+                  ],
+                  "allergens": [
+                    "Sesame"
+                  ]
                 },
                 {
                   "id": 8,
@@ -706,7 +1019,23 @@
                   "category": "Starters",
                   "description": "Sourdough, whipped ricotta, truffle honey.",
                   "image": "/images/menu/truffle-toast.jpg",
-                  "imageAlt": "Truffle Toast"
+                  "imageAlt": "Truffle Toast",
+                  "slug": "truffle-toast",
+                  "ingredients": [
+                    "Toasted sourdough",
+                    "Whipped ricotta",
+                    "Black truffle honey",
+                    "Thyme",
+                    "Flaky salt"
+                  ],
+                  "dietary": [
+                    "V",
+                    "NF"
+                  ],
+                  "allergens": [
+                    "Gluten",
+                    "Dairy"
+                  ]
                 },
                 {
                   "id": 9,
@@ -715,7 +1044,23 @@
                   "category": "Desserts",
                   "description": "Espresso-soaked ladyfingers, mascarpone.",
                   "image": "/images/menu/tiramisu.jpg",
-                  "imageAlt": "Tiramisu"
+                  "imageAlt": "Tiramisu",
+                  "slug": "tiramisu",
+                  "ingredients": [
+                    "Espresso-soaked ladyfingers",
+                    "Mascarpone cream",
+                    "Cocoa",
+                    "Marsala"
+                  ],
+                  "dietary": [
+                    "V",
+                    "NF"
+                  ],
+                  "allergens": [
+                    "Gluten",
+                    "Dairy",
+                    "Egg"
+                  ]
                 },
                 {
                   "id": 10,
@@ -724,7 +1069,23 @@
                   "category": "Desserts",
                   "description": "Fluffy stack, maple, fresh berries.",
                   "image": "/images/menu/berry-pancakes.jpg",
-                  "imageAlt": "Berry Pancakes"
+                  "imageAlt": "Berry Pancakes",
+                  "slug": "berry-pancakes",
+                  "ingredients": [
+                    "Buttermilk pancakes",
+                    "Fresh berries",
+                    "Maple syrup",
+                    "Vanilla cream"
+                  ],
+                  "dietary": [
+                    "V",
+                    "NF"
+                  ],
+                  "allergens": [
+                    "Gluten",
+                    "Dairy",
+                    "Egg"
+                  ]
                 },
                 {
                   "id": 11,
@@ -733,7 +1094,22 @@
                   "category": "Drinks",
                   "description": "Gold rum, passion fruit, smoked cinnamon.",
                   "image": "/images/menu/cocktail.jpg",
-                  "imageAlt": "Signature Cocktail"
+                  "imageAlt": "Signature Cocktail",
+                  "slug": "signature-cocktail",
+                  "ingredients": [
+                    "Gold rum",
+                    "Passion fruit",
+                    "Smoked cinnamon syrup",
+                    "Fresh lime"
+                  ],
+                  "dietary": [
+                    "VG",
+                    "V",
+                    "GF",
+                    "DF",
+                    "NF"
+                  ],
+                  "allergens": []
                 },
                 {
                   "id": 12,
@@ -742,7 +1118,21 @@
                   "category": "Drinks",
                   "description": "Single-origin pour over, house roast.",
                   "image": "/images/menu/coffee.jpg",
-                  "imageAlt": "Artisan Coffee"
+                  "imageAlt": "Artisan Coffee",
+                  "slug": "artisan-coffee",
+                  "ingredients": [
+                    "Single-origin beans",
+                    "House roast",
+                    "Slow pour over"
+                  ],
+                  "dietary": [
+                    "VG",
+                    "V",
+                    "GF",
+                    "DF",
+                    "NF"
+                  ],
+                  "allergens": []
                 },
                 {
                   "id": 13,
@@ -751,7 +1141,23 @@
                   "category": "Main Course",
                   "description": "San Marzano, buffalo mozzarella, basil.",
                   "image": "/images/menu/pizza.jpg",
-                  "imageAlt": "Wood-fired Pizza"
+                  "imageAlt": "Wood-fired Pizza",
+                  "slug": "wood-fired-pizza",
+                  "ingredients": [
+                    "48-hour sourdough base",
+                    "San Marzano tomatoes",
+                    "Buffalo mozzarella",
+                    "Fresh basil",
+                    "Olive oil"
+                  ],
+                  "dietary": [
+                    "V",
+                    "NF"
+                  ],
+                  "allergens": [
+                    "Gluten",
+                    "Dairy"
+                  ]
                 },
                 {
                   "id": 14,
@@ -760,10 +1166,28 @@
                   "category": "Main Course",
                   "description": "Wagyu patty, aged cheddar, brioche bun.",
                   "image": "/images/menu/burger.jpg",
-                  "imageAlt": "Classic Burger"
+                  "imageAlt": "Classic Burger",
+                  "slug": "classic-burger",
+                  "ingredients": [
+                    "Wagyu beef patty",
+                    "Aged cheddar",
+                    "Brioche bun",
+                    "House pickles",
+                    "Smoky sauce"
+                  ],
+                  "dietary": [
+                    "NF"
+                  ],
+                  "allergens": [
+                    "Gluten",
+                    "Dairy",
+                    "Egg",
+                    "Mustard"
+                  ]
                 }
               ],
-              "enquireText": "Enquire"
+              "enquireText": "Enquire",
+              "viewText": "View Dish"
             }
           }
         },
@@ -782,13 +1206,6 @@
             "DineLuxMenuFull1": {
               "showFilter": true,
               "showSearch": true
-            },
-            "DineLuxOrderMenu1": {
-              "anchorId": "order",
-              "tagline": "Pick your favourites",
-              "title": "What would you like today?",
-              "showFilter": true,
-              "showSearch": true
             }
           }
         },
@@ -801,8 +1218,8 @@
               "description": "Use code",
               "code": "DINE20",
               "descriptionSuffix": "at checkout.",
-              "btnText": "Order Now",
-              "btnLink": "/order-online",
+              "btnText": "View Menu",
+              "btnLink": "/menu",
               "image": "/images/menu/burger.jpg",
               "imageAlt": "Burger"
             }
@@ -956,7 +1373,7 @@
             "DineLuxEventsBlog1": {
               "blogTagline": "From the blog",
               "blogTitle": "Latest Stories",
-              "blogLimit": 3
+              "blogLimit": 4
             }
           }
         },
@@ -1004,21 +1421,6 @@
                 },
                 {
                   "label": "Gallery"
-                }
-              ]
-            },
-            "DineLuxOffersPageBanner1": {
-              "title": "Our Offers",
-              "tagline": "Taste more, save more",
-              "backgroundImage": "/images/menu/smoky-skewers.jpg",
-              "backgroundImageAlt": "",
-              "breadcrumbs": [
-                {
-                  "label": "Home",
-                  "url": "/"
-                },
-                {
-                  "label": "Special Offers"
                 }
               ]
             },
@@ -1082,21 +1484,6 @@
                 }
               ]
             },
-            "DineLuxTeamPageBanner1": {
-              "title": "Our Team",
-              "tagline": "Meet the people behind DineLux",
-              "backgroundImage": "/images/chef/kitchen.jpg",
-              "backgroundImageAlt": "",
-              "breadcrumbs": [
-                {
-                  "label": "Home",
-                  "url": "/"
-                },
-                {
-                  "label": "Our Team"
-                }
-              ]
-            },
             "DineLuxLocationPageBanner1": {
               "title": "Our Location",
               "tagline": "Visit us at our restaurant",
@@ -1139,6 +1526,126 @@
                 },
                 {
                   "label": "Terms & Conditions"
+                }
+              ]
+            },
+            "DineLuxDrinksPageBanner1": {
+              "title": "Drinks & Wine",
+              "tagline": "Raise a glass with us",
+              "backgroundImage": "/images/menu/cocktail.jpg",
+              "backgroundImageAlt": "",
+              "breadcrumbs": [
+                {
+                  "label": "Home",
+                  "url": "/"
+                },
+                {
+                  "label": "Drinks & Wine"
+                }
+              ]
+            },
+            "DineLuxSetMenusPageBanner1": {
+              "title": "Set & Tasting Menus",
+              "tagline": "Course by course",
+              "backgroundImage": "/images/reservation/table.jpg",
+              "backgroundImageAlt": "",
+              "breadcrumbs": [
+                {
+                  "label": "Home",
+                  "url": "/"
+                },
+                {
+                  "label": "Set & Tasting Menus"
+                }
+              ]
+            },
+            "DineLuxDietaryPageBanner1": {
+              "title": "Dietary Info",
+              "tagline": "Good food for everyone",
+              "backgroundImage": "/images/menu/buddha-bowl.jpg",
+              "backgroundImageAlt": "",
+              "breadcrumbs": [
+                {
+                  "label": "Home",
+                  "url": "/"
+                },
+                {
+                  "label": "Dietary Info"
+                }
+              ]
+            },
+            "DineLuxIngredientsPageBanner1": {
+              "title": "Our Ingredients",
+              "tagline": "Fresh, local, seasonal",
+              "backgroundImage": "/images/chef/kitchen.jpg",
+              "backgroundImageAlt": "",
+              "breadcrumbs": [
+                {
+                  "label": "Home",
+                  "url": "/"
+                },
+                {
+                  "label": "Our Ingredients"
+                }
+              ]
+            },
+            "DineLuxAwardsPageBanner1": {
+              "title": "Awards & Press",
+              "tagline": "Recognised for excellence",
+              "backgroundImage": "/images/gallery/gallery-05.jpg",
+              "backgroundImageAlt": "",
+              "breadcrumbs": [
+                {
+                  "label": "Home",
+                  "url": "/"
+                },
+                {
+                  "label": "Awards & Press"
+                }
+              ]
+            },
+            "DineLuxCateringPageBanner1": {
+              "title": "Catering",
+              "tagline": "DineLux, wherever you are",
+              "backgroundImage": "/images/gallery/gallery-06.jpg",
+              "backgroundImageAlt": "",
+              "breadcrumbs": [
+                {
+                  "label": "Home",
+                  "url": "/"
+                },
+                {
+                  "label": "Catering"
+                }
+              ]
+            },
+            "DineLuxCelebrationsPageBanner1": {
+              "title": "Celebrations",
+              "tagline": "Moments worth remembering",
+              "backgroundImage": "/images/gallery/gallery-02.jpg",
+              "backgroundImageAlt": "",
+              "breadcrumbs": [
+                {
+                  "label": "Home",
+                  "url": "/"
+                },
+                {
+                  "label": "Celebrations"
+                }
+              ]
+            },
+            "DineLuxCookiePageBanner1": {
+              "title": "Cookie Policy",
+              "tagline": "How we use cookies",
+              "backgroundImage": "/images/about/interior-2.jpg",
+              "backgroundImageAlt": "",
+              "breadcrumbs": [
+                {
+                  "label": "Home",
+                  "url": "/"
+                },
+                {
+                  "label": "Cookie Policy"
                 }
               ]
             }
@@ -1230,7 +1737,7 @@
                 }
               ],
               "btnText": "Meet the Team",
-              "btnLink": "/team",
+              "btnLink": "#team",
               "stats": [
                 {
                   "value": "15+",
@@ -1337,76 +1844,8 @@
               ],
               "submitText": "Book Now",
               "successMessage": "Your table is reserved! A confirmation SMS is on its way.",
-              "note": "Free cancellation up to 4 hours before your booking. For groups larger than 10, see Private Dining."
-            }
-          }
-        },
-        "OrderHero": {
-          "variants": {
-            "DineLuxOrderHero1": {
-              "tagline": "Delivery & Takeaway",
-              "title": "Order Online",
-              "subtitle": "Delicious Food, Delivered",
-              "description": "Pick a dish and send us an enquiry — we'll confirm your order by phone.",
-              "image": "/images/menu/burger.jpg",
-              "imageAlt": "Burger",
-              "primaryBtnText": "Order Now",
-              "primaryBtnLink": "#order",
-              "secondaryBtnText": "Contact Us",
-              "secondaryBtnLink": "/contact",
-              "perks": [
-                {
-                  "icon": "truck",
-                  "text": "Free delivery over $40"
-                },
-                {
-                  "icon": "clock",
-                  "text": "Delivered in ~45 mins"
-                },
-                {
-                  "icon": "shield",
-                  "text": "Safe & contactless"
-                }
-              ]
-            }
-          }
-        },
-        "OffersGrid": {
-          "variants": {
-            "DineLuxOffers1": {
-              "btnText": "Enquire Now",
-              "btnLink": "/contact",
-              "note": "Offers cannot be combined. Mention the code when you book or order.",
-              "offers": [
-                {
-                  "title": "Flat 20% OFF",
-                  "description": "On all online orders",
-                  "code": "DINE20",
-                  "image": "/images/menu/burger.jpg",
-                  "gradient": "from-red-900 to-coal"
-                },
-                {
-                  "title": "10% Welcome",
-                  "description": "Your first order with us",
-                  "code": "WELCOME10",
-                  "image": "/images/menu/pizza.jpg",
-                  "gradient": "from-amber-900 to-coal"
-                },
-                {
-                  "title": "Free Dessert",
-                  "description": "With every main course on weekdays",
-                  "code": "SWEETDAY",
-                  "image": "/images/menu/tiramisu.jpg",
-                  "gradient": "from-rose-900 to-coal"
-                },
-                {
-                  "title": "Happy Hours",
-                  "description": "1+1 cocktails, 5–7 PM daily",
-                  "code": "HAPPY57",
-                  "image": "/images/menu/cocktail.jpg",
-                  "gradient": "from-purple-900 to-coal"
-                }
-              ]
+              "note": "Free cancellation up to 4 hours before your booking. For groups larger than 10, see Private Dining.",
+              "redirectTo": "/thank-you"
             }
           }
         },
@@ -1595,7 +2034,8 @@
                 }
               ],
               "submitText": "Send Message",
-              "successMessage": "Thank you! We will get back to you soon."
+              "successMessage": "Thank you! We will get back to you soon.",
+              "redirectTo": "/thank-you"
             }
           }
         },
@@ -1676,101 +2116,114 @@
               "submitText": "Submit Review",
               "successMessage": "Thanks for your review!"
             },
-            "DineLuxPrivateEnquiry1": {
+            "DineLuxCateringForm1": {
               "theme": "light",
-              "anchorId": "enquire",
-              "tagline": "Enquiry",
-              "title": "Plan Your Private Event",
+              "anchorId": "enquiry",
+              "tagline": "Get a quote",
+              "title": "Catering Enquiry",
               "fields": [
                 {
                   "name": "name",
-                  "label": "Full Name",
+                  "label": "Your Name",
                   "type": "text"
                 },
                 {
                   "name": "email",
-                  "label": "Email",
+                  "label": "Email Address",
                   "type": "email"
                 },
                 {
-                  "name": "room",
-                  "label": "Room",
-                  "type": "select",
-                  "options": [
-                    "The Gold Room",
-                    "The Wine Cellar",
-                    "The Grand Hall"
-                  ]
-                },
-                {
-                  "name": "guests",
-                  "label": "Guests",
-                  "type": "number",
-                  "min": 2
+                  "name": "phone",
+                  "label": "Phone Number",
+                  "type": "tel"
                 },
                 {
                   "name": "date",
-                  "label": "Date",
+                  "label": "Event Date",
                   "type": "date"
                 },
                 {
-                  "name": "budget",
-                  "label": "Budget (per head)",
+                  "name": "guests",
+                  "label": "Number of Guests",
+                  "type": "number",
+                  "min": 20
+                },
+                {
+                  "name": "package",
+                  "label": "Package",
                   "type": "select",
                   "options": [
-                    "$50–$80",
-                    "$80–$120",
-                    "$120+"
+                    "Classic",
+                    "Signature",
+                    "Grand",
+                    "Not sure yet"
                   ]
                 },
                 {
-                  "name": "notes",
+                  "name": "message",
                   "label": "Tell us about your event",
                   "type": "textarea",
-                  "full": true,
-                  "required": false
+                  "full": true
                 }
               ],
               "submitText": "Send Enquiry",
-              "successMessage": "Thank you! We will get back to you soon."
-            }
-          }
-        },
-        "PrivateDiningHero": {
-          "variants": {
-            "DineLuxPrivateHero1": {
-              "tagline": "Exclusive",
-              "title": "Private Dining",
-              "subtitle": "Host your special events with us",
-              "description": "Perfect for birthdays, corporate events, anniversaries and more.",
-              "bgImage": "/images/home/hero-bg.jpg",
-              "btnText": "Inquire Now",
-              "btnLink": "#enquire"
-            }
-          }
-        },
-        "RoomsGrid": {
-          "variants": {
-            "DineLuxRooms1": {
-              "tagline": "Our spaces",
-              "title": "Choose Your Room",
-              "rooms": [
+              "successMessage": "Thank you! Our catering team will contact you within 24 hours.",
+              "redirectTo": "/thank-you"
+            },
+            "DineLuxCelebrationForm1": {
+              "theme": "light",
+              "anchorId": "enquiry",
+              "tagline": "Plan your day",
+              "title": "Celebration Enquiry",
+              "fields": [
                 {
-                  "name": "The Gold Room",
-                  "capacity": "Up to 12 guests",
-                  "image": "/images/about/interior-1.jpg"
+                  "name": "name",
+                  "label": "Your Name",
+                  "type": "text"
                 },
                 {
-                  "name": "The Wine Cellar",
-                  "capacity": "Up to 20 guests",
-                  "image": "/images/about/interior-2.jpg"
+                  "name": "email",
+                  "label": "Email Address",
+                  "type": "email"
                 },
                 {
-                  "name": "The Grand Hall",
-                  "capacity": "Up to 80 guests",
-                  "image": "/images/events/wedding-hall.jpg"
+                  "name": "phone",
+                  "label": "Phone Number",
+                  "type": "tel"
+                },
+                {
+                  "name": "date",
+                  "label": "Event Date",
+                  "type": "date"
+                },
+                {
+                  "name": "guests",
+                  "label": "Number of Guests",
+                  "type": "number",
+                  "min": 1
+                },
+                {
+                  "name": "occasion",
+                  "label": "Occasion",
+                  "type": "select",
+                  "options": [
+                    "Birthday",
+                    "Anniversary",
+                    "Proposal",
+                    "Family get-together",
+                    "Other"
+                  ]
+                },
+                {
+                  "name": "message",
+                  "label": "Anything we should know?",
+                  "type": "textarea",
+                  "full": true
                 }
-              ]
+              ],
+              "submitText": "Send Enquiry",
+              "successMessage": "Thank you! We will call you soon to plan your celebration.",
+              "redirectTo": "/thank-you"
             }
           }
         },
@@ -1888,6 +2341,40 @@
                   "text": "We may modify these terms at any time. Changes are effective immediately upon posting."
                 }
               ]
+            },
+            "DineLuxCookieContent1": {
+              "lastUpdated": "December 1, 2026",
+              "contactEmail": "info@dinelux.com",
+              "sections": [
+                {
+                  "heading": "1. What Are Cookies",
+                  "text": "Cookies are small text files saved on your device when you visit a website. They help the site remember your visit and work properly."
+                },
+                {
+                  "heading": "2. Cookies We Use",
+                  "text": "We use essential cookies that keep the website working, and optional analytics cookies that help us understand which pages are useful."
+                },
+                {
+                  "heading": "3. Essential Cookies",
+                  "text": "These are needed for basic features such as page navigation and forms. They cannot be switched off."
+                },
+                {
+                  "heading": "4. Analytics Cookies",
+                  "text": "With your consent, we use anonymous analytics to count visits and improve our pages. No personal information is sold or shared."
+                },
+                {
+                  "heading": "5. Third-party Cookies",
+                  "text": "Embedded content such as maps may set their own cookies. Please check the policies of those providers."
+                },
+                {
+                  "heading": "6. Managing Cookies",
+                  "text": "You can block or delete cookies in your browser settings. Some parts of the website may not work as expected without them."
+                },
+                {
+                  "heading": "7. Changes to This Policy",
+                  "text": "We may update this policy from time to time. The date at the top shows when it was last changed."
+                }
+              ]
             }
           }
         },
@@ -1899,6 +2386,520 @@
               "description": "Tell us what you'd like and our team will get back to you shortly.",
               "subjectValue": "Product Enquiry",
               "messageTemplate": "Hi, I would like to know more about: {product}"
+            }
+          }
+        },
+        "DishDetail": {
+          "variants": {
+            "DineLuxDishDetail1": {
+              "backText": "← Back to Menu",
+              "backLink": "/menu",
+              "ingredientsTitle": "What's on the plate",
+              "dietaryTitle": "Suitable for",
+              "allergensTitle": "Contains",
+              "noAllergensText": "No major allergens",
+              "enquireText": "Enquire About This Dish",
+              "reserveText": "Reserve a Table",
+              "reserveLink": "/reservation",
+              "dietaryLink": "/dietary-info",
+              "dietaryLinkText": "Full dietary & allergen guide",
+              "relatedTitle": "You may also like",
+              "relatedLimit": 3
+            }
+          }
+        },
+        "DietaryInfo": {
+          "variants": {
+            "DineLuxDietary1": {
+              "tagline": "Eat with confidence",
+              "title": "Dietary & Allergen Guide",
+              "text": "Every dish on our menu is marked so you can choose with ease. Tell your server about any allergy and our kitchen will take care of you.",
+              "legend": [
+                {
+                  "code": "V",
+                  "label": "Vegetarian",
+                  "description": "No meat or fish."
+                },
+                {
+                  "code": "VG",
+                  "label": "Vegan",
+                  "description": "No animal products at all."
+                },
+                {
+                  "code": "GF",
+                  "label": "Gluten-free",
+                  "description": "Made without gluten ingredients."
+                },
+                {
+                  "code": "DF",
+                  "label": "Dairy-free",
+                  "description": "No milk, butter, cream or cheese."
+                },
+                {
+                  "code": "NF",
+                  "label": "Nut-free",
+                  "description": "Prepared without nuts."
+                }
+              ],
+              "tableTitle": "Dish by dish",
+              "columns": {
+                "dish": "Dish",
+                "category": "Category",
+                "dietary": "Suitable for",
+                "allergens": "Contains"
+              },
+              "noneText": "—",
+              "noteTitle": "A note from our kitchen",
+              "note": "Our kitchen handles gluten, nuts, dairy, egg, fish and sesame. We take great care to avoid cross-contact, but we cannot guarantee any dish is completely free of allergens. Please speak to us before you order.",
+              "btnText": "Ask Our Team",
+              "btnLink": "/contact"
+            }
+          }
+        },
+        "DrinksMenu": {
+          "variants": {
+            "DineLuxDrinks1": {
+              "tagline": "From our bar",
+              "title": "Drinks & Wine",
+              "text": "A cellar chosen by our sommelier, cocktails shaken to order and alcohol-free drinks made with the same care.",
+              "image": "/images/menu/cocktail.jpg",
+              "imageAlt": "Signature cocktail at the DineLux bar",
+              "groups": [
+                {
+                  "title": "Red Wine",
+                  "items": [
+                    {
+                      "name": "Barolo Riserva",
+                      "description": "Rose, cherry and leather with firm tannins.",
+                      "note": "Piedmont, Italy"
+                    },
+                    {
+                      "name": "Pinot Noir",
+                      "description": "Silky red berries and a hint of spice.",
+                      "note": "Burgundy, France"
+                    },
+                    {
+                      "name": "Malbec Reserva",
+                      "description": "Plum, dark chocolate and soft oak.",
+                      "note": "Mendoza, Argentina"
+                    }
+                  ]
+                },
+                {
+                  "title": "White & Sparkling",
+                  "items": [
+                    {
+                      "name": "Chablis Premier Cru",
+                      "description": "Crisp, mineral and lightly citrus.",
+                      "note": "Burgundy, France"
+                    },
+                    {
+                      "name": "Sauvignon Blanc",
+                      "description": "Fresh passion fruit and cut grass.",
+                      "note": "Marlborough, New Zealand"
+                    },
+                    {
+                      "name": "Champagne Brut",
+                      "description": "Fine bubbles with brioche and green apple.",
+                      "note": "Champagne, France"
+                    }
+                  ]
+                },
+                {
+                  "title": "Signature Cocktails",
+                  "items": [
+                    {
+                      "name": "DineLux Gold",
+                      "description": "Gold rum, passion fruit, smoked cinnamon.",
+                      "note": "House favourite"
+                    },
+                    {
+                      "name": "Garden Negroni",
+                      "description": "Gin, bitter aperitivo, rosemary vermouth.",
+                      "note": "Stirred"
+                    },
+                    {
+                      "name": "Saffron Sour",
+                      "description": "Bourbon, saffron honey, lemon, egg white.",
+                      "note": "Shaken"
+                    }
+                  ]
+                },
+                {
+                  "title": "Alcohol-free",
+                  "items": [
+                    {
+                      "name": "Cucumber Cooler",
+                      "description": "Cucumber, mint, lime and soda.",
+                      "note": "Mocktail"
+                    },
+                    {
+                      "name": "Berry Spritz",
+                      "description": "Mixed berries, elderflower and tonic.",
+                      "note": "Mocktail"
+                    },
+                    {
+                      "name": "Artisan Coffee & Tea",
+                      "description": "Single-origin pour over and loose-leaf teas.",
+                      "note": "Hot drinks"
+                    }
+                  ]
+                }
+              ],
+              "note": "Please drink responsibly. We serve alcohol only to guests aged 21 and over."
+            }
+          }
+        },
+        "SetMenus": {
+          "variants": {
+            "DineLuxSetMenus1": {
+              "tagline": "Let us choose for you",
+              "title": "Set & Tasting Menus",
+              "text": "Sit back and enjoy a menu planned by our chefs, course by course.",
+              "menus": [
+                {
+                  "name": "Lunch Set",
+                  "time": "Mon – Fri · 12 PM – 3 PM",
+                  "image": "/images/menu/pasta.jpg",
+                  "imageAlt": "Lunch set pasta course",
+                  "courses": [
+                    {
+                      "course": "Starter",
+                      "dish": "Garden Salad or Truffle Toast"
+                    },
+                    {
+                      "course": "Main",
+                      "dish": "Pasta Alfredo or Grilled Salmon"
+                    },
+                    {
+                      "course": "Dessert",
+                      "dish": "Tiramisu"
+                    }
+                  ],
+                  "note": "3 courses"
+                },
+                {
+                  "name": "Dinner Set",
+                  "time": "Daily · 6 PM – 10 PM",
+                  "image": "/images/menu/ribeye-steak.jpg",
+                  "imageAlt": "Dinner set ribeye steak",
+                  "courses": [
+                    {
+                      "course": "Starter",
+                      "dish": "Smoky Skewers"
+                    },
+                    {
+                      "course": "Main",
+                      "dish": "Ribeye Steak or Chicken Biryani"
+                    },
+                    {
+                      "course": "Dessert",
+                      "dish": "Berry Pancakes"
+                    },
+                    {
+                      "course": "Drink",
+                      "dish": "Glass of house wine or mocktail"
+                    }
+                  ],
+                  "note": "4 courses"
+                },
+                {
+                  "name": "Chef's Tasting Menu",
+                  "time": "Thu – Sat · 7 PM",
+                  "image": "/images/menu/truffle-toast.jpg",
+                  "imageAlt": "Tasting menu course",
+                  "courses": [
+                    {
+                      "course": "Amuse-bouche",
+                      "dish": "Chef's daily bite"
+                    },
+                    {
+                      "course": "Starter",
+                      "dish": "Truffle Toast"
+                    },
+                    {
+                      "course": "Fish",
+                      "dish": "Grilled Salmon"
+                    },
+                    {
+                      "course": "Main",
+                      "dish": "Ribeye Steak"
+                    },
+                    {
+                      "course": "Dessert",
+                      "dish": "Tiramisu"
+                    }
+                  ],
+                  "note": "5 courses · wine pairing available",
+                  "featured": true
+                },
+                {
+                  "name": "Weekend Brunch",
+                  "time": "Sat – Sun · 10 AM – 2 PM",
+                  "image": "/images/menu/berry-pancakes.jpg",
+                  "imageAlt": "Weekend brunch pancakes",
+                  "courses": [
+                    {
+                      "course": "To start",
+                      "dish": "Fresh juice & Artisan Coffee"
+                    },
+                    {
+                      "course": "Main",
+                      "dish": "Berry Pancakes or Buddha Bowl"
+                    },
+                    {
+                      "course": "Sweet",
+                      "dish": "Pastry of the day"
+                    }
+                  ],
+                  "note": "3 courses"
+                }
+              ],
+              "featuredText": "Chef's choice",
+              "btnText": "Book This Menu",
+              "btnLink": "/reservation"
+            }
+          }
+        },
+        "ProcessSteps": {
+          "variants": {
+            "DineLuxFarmSteps1": {
+              "tagline": "The journey",
+              "title": "From Farm to Your Plate",
+              "steps": [
+                {
+                  "title": "Grown with care",
+                  "text": "Our partner farms grow without harsh chemicals and harvest at peak flavour."
+                },
+                {
+                  "title": "Delivered fresh",
+                  "text": "Produce arrives every morning and is checked by our chefs on arrival."
+                },
+                {
+                  "title": "Cooked the same day",
+                  "text": "Sauces, breads and pastas are made from scratch in our kitchen."
+                },
+                {
+                  "title": "Served to you",
+                  "text": "Plated simply so the ingredients can speak for themselves."
+                }
+              ]
+            },
+            "DineLuxCateringSteps1": {
+              "tagline": "How it works",
+              "title": "Catering in 4 Easy Steps",
+              "steps": [
+                {
+                  "title": "Send an enquiry",
+                  "text": "Tell us the date, the number of guests and the kind of event."
+                },
+                {
+                  "title": "Plan the menu",
+                  "text": "Our chef suggests a menu and adjusts it to your taste and budget."
+                },
+                {
+                  "title": "Confirm the details",
+                  "text": "We agree on timings, staff, setup and any dietary needs."
+                },
+                {
+                  "title": "Enjoy your event",
+                  "text": "We cook, deliver, serve and clean up, so you can relax."
+                }
+              ]
+            }
+          }
+        },
+        "AwardsList": {
+          "variants": {
+            "DineLuxAwards1": {
+              "tagline": "Recognition",
+              "title": "Awards & Honours",
+              "awards": [
+                {
+                  "year": "2025",
+                  "title": "Best Fine Dining Restaurant",
+                  "organisation": "New York Food Awards"
+                },
+                {
+                  "year": "2024",
+                  "title": "Recommended Restaurant",
+                  "organisation": "City Dining Guide"
+                },
+                {
+                  "year": "2024",
+                  "title": "Chef of the Year – Rahul Sharma",
+                  "organisation": "Culinary Excellence Awards"
+                },
+                {
+                  "year": "2023",
+                  "title": "Top 10 Wine Lists",
+                  "organisation": "Wine & Dine Magazine"
+                },
+                {
+                  "year": "2022",
+                  "title": "Travellers' Choice",
+                  "organisation": "Global Travel Reviews"
+                },
+                {
+                  "year": "2021",
+                  "title": "Best New Restaurant",
+                  "organisation": "Taste of the City"
+                }
+              ]
+            }
+          }
+        },
+        "PressQuotes": {
+          "variants": {
+            "DineLuxPress1": {
+              "tagline": "In the press",
+              "title": "What Critics Say",
+              "quotes": [
+                {
+                  "publication": "The City Times",
+                  "quote": "A dining room that feels both grand and warm, with food to match.",
+                  "date": "March 2025"
+                },
+                {
+                  "publication": "Food & Travel Weekly",
+                  "quote": "The tasting menu is one of the most memorable meals in town.",
+                  "date": "November 2024"
+                },
+                {
+                  "publication": "Gourmet Journal",
+                  "quote": "Seasonal, precise and full of flavour. Book well ahead.",
+                  "date": "June 2024"
+                }
+              ]
+            }
+          }
+        },
+        "CateringPackages": {
+          "variants": {
+            "DineLuxCateringPackages1": {
+              "tagline": "Packages",
+              "title": "Choose Your Package",
+              "text": "Every package can be adjusted. Tell us what you need and we will tailor it for you.",
+              "packages": [
+                {
+                  "name": "Classic",
+                  "serves": "20 – 50 guests",
+                  "description": "Perfect for office lunches and small gatherings.",
+                  "items": [
+                    "2 starters",
+                    "2 mains",
+                    "1 dessert",
+                    "Drop-off delivery"
+                  ]
+                },
+                {
+                  "name": "Signature",
+                  "serves": "50 – 150 guests",
+                  "description": "Our most popular choice for parties and celebrations.",
+                  "items": [
+                    "3 starters",
+                    "3 mains",
+                    "2 desserts",
+                    "Serving staff",
+                    "Table setup"
+                  ],
+                  "featured": true
+                },
+                {
+                  "name": "Grand",
+                  "serves": "150+ guests",
+                  "description": "Full-service catering for weddings and large events.",
+                  "items": [
+                    "Live cooking stations",
+                    "4 mains",
+                    "Dessert table",
+                    "Full staff & bar",
+                    "Event coordinator"
+                  ]
+                }
+              ],
+              "featuredText": "Most popular",
+              "btnText": "Enquire Now",
+              "btnLink": "#enquiry"
+            }
+          }
+        },
+        "Occasions": {
+          "variants": {
+            "DineLuxCelebrations1": {
+              "tagline": "Make it special",
+              "title": "Celebrate With Us",
+              "text": "Tell us what you are celebrating and we will take care of the details.",
+              "occasions": [
+                {
+                  "title": "Birthdays",
+                  "image": "/images/gallery/gallery-02.jpg",
+                  "imageAlt": "Birthday table",
+                  "text": "A personalised cake, candles and a table set just for you.",
+                  "includes": [
+                    "Custom cake",
+                    "Table decoration",
+                    "Birthday song"
+                  ]
+                },
+                {
+                  "title": "Anniversaries",
+                  "image": "/images/gallery/gallery-08.jpg",
+                  "imageAlt": "Anniversary dinner",
+                  "text": "A quiet corner, flowers on the table and a glass of champagne.",
+                  "includes": [
+                    "Window table",
+                    "Fresh flowers",
+                    "Champagne toast"
+                  ]
+                },
+                {
+                  "title": "Proposals",
+                  "image": "/images/gallery/gallery-04.jpg",
+                  "imageAlt": "Candlelit proposal setup",
+                  "text": "We help plan the moment, from the setting to the surprise.",
+                  "includes": [
+                    "Candlelit setup",
+                    "Ring hand-off",
+                    "Photo moment"
+                  ]
+                },
+                {
+                  "title": "Family Get-togethers",
+                  "image": "/images/gallery/gallery-10.jpg",
+                  "imageAlt": "Family dinner",
+                  "text": "Long tables, sharing plates and a menu everyone will love.",
+                  "includes": [
+                    "Group menu",
+                    "Kids' options",
+                    "Reserved area"
+                  ]
+                }
+              ],
+              "includesTitle": "Includes",
+              "btnText": "Plan My Celebration",
+              "btnLink": "#enquiry"
+            }
+          }
+        },
+        "ThankYou": {
+          "variants": {
+            "DineLuxThankYou1": {
+              "tagline": "Message received",
+              "title": "Thank You!",
+              "text": "We have received your request. A member of our team will get back to you within 24 hours.",
+              "stepsTitle": "What happens next",
+              "steps": [
+                "We review your request",
+                "We call or email you to confirm",
+                "We get everything ready for you"
+              ],
+              "image": "/images/home/hero-restaurant.webp",
+              "imageAlt": "DineLux dining room",
+              "primaryBtnText": "Back to Home",
+              "primaryBtnLink": "/",
+              "secondaryBtnText": "Explore Menu",
+              "secondaryBtnLink": "/menu"
             }
           }
         }

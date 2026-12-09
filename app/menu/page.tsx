@@ -13,7 +13,7 @@ export default function MenuPage() {
     <>
       <PageBanner data={sections.PageBanner.variants.DineLuxMenuPageBanner1} />
       <MenuShowcaseSection data={sections.MenuShowcase.variants.DineLuxMenuFull1} catalog={sections.MenuCatalog.variants.DineLuxMenuCatalog1} />
-      <CtaBanner data={sections.CtaBanner.variants.DineLuxOrderCta1} />
+      <CtaBanner data={sections.CtaBanner.variants.DineLuxMenuCta1} />
     </>
   );
 }

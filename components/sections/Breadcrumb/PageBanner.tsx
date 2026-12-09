@@ -8,7 +8,7 @@ export default function PageBanner({ data }: { data: PageBannerData }) {
       <Img src={data.backgroundImage} alt={data.backgroundImageAlt} className="absolute inset-0 h-full w-full object-cover" />
       <div className="absolute inset-0 bg-gradient-to-t from-ink/85 via-ink/20 to-transparent" />
       <div className="container-x relative stagger text-shadow text-center">
-        <p className="eyebrow">{data.tagline}</p>
+        <p className="eyebrow !text-gold-light">{data.tagline}</p>
         <h1 className="mt-3 font-serif text-4xl font-bold text-cream sm:text-5xl lg:text-6xl">{data.title}</h1>
         <nav aria-label="Breadcrumb" className="mx-auto mt-4 flex w-fit items-center gap-2 text-sm text-cream/60">
           {data.breadcrumbs.map((b, i) => (

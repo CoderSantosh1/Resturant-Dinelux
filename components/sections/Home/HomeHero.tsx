@@ -4,26 +4,26 @@ import Img from "@/components/ui/Img";
 
 export default function HomeHero({ data }: { data: HomeHeroData }) {
   return (
-    <section className="relative flex min-h-[100svh] items-center justify-center overflow-hidden text-center">
-      <Img src={data.bgImage} alt={data.bgImageAlt} className="absolute inset-0 h-full w-full scale-105 object-cover" />
-      <div className="absolute inset-0 bg-ink/20" />
-      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(11,9,6,0.45)_0%,transparent_70%)]" />
+    <section className="relative flex min-h-[100svh] items-center overflow-hidden">
+      <Img src={data.bgImage} alt={data.bgImageAlt} className="absolute inset-0 h-full w-full object-cover object-[70%_center]" />
+      {/* Shade only behind the text on the left; the photo stays bright on the right. */}
+      <div className="absolute inset-0 bg-gradient-to-r from-[#15110b]/90 via-[#15110b]/55 to-transparent" />
+      <div className="absolute inset-0 bg-[#15110b]/45 lg:hidden" />
 
-      <div className="container-x relative stagger text-shadow px-6">
-        <p className="eyebrow">{data.tagline}</p>
-        <h1 className="mx-auto mt-5 max-w-4xl font-serif text-5xl font-bold leading-[1.05] text-cream sm:text-7xl lg:text-8xl">
-          {data.titleLine1} <span className="block italic text-gold">{data.titleLine2}</span>
-        </h1>
-        <p className="mx-auto mt-6 max-w-md text-base text-cream/75 sm:text-lg">{data.description}</p>
-        <div className="mt-10 flex flex-wrap items-center justify-center gap-4">
-          <Link href={data.primaryBtnLink} className="btn-gold">{data.primaryBtnText}</Link>
-          <Link href={data.secondaryBtnLink} className="btn-outline">{data.secondaryBtnText}</Link>
+      <div className="container-x relative pt-20">
+        <div className="stagger text-shadow max-w-3xl">
+          <p className="text-xs font-medium uppercase tracking-[0.3em] text-gold-light sm:text-sm">{data.tagline}</p>
+          <h1 className="mt-5 font-serif text-5xl font-bold leading-[1.08] text-white sm:text-6xl lg:text-7xl">
+            {data.titleLine1}
+            <span className="block text-gold-light">{data.titleLine2}</span>
+          </h1>
+          <p className="mt-6 max-w-xl text-base leading-relaxed text-white/85 sm:text-lg">{data.description}</p>
+          <div className="mt-9 flex flex-wrap items-center gap-4">
+            <Link href={data.primaryBtnLink} className="btn-gold !px-8 !py-3.5 shadow-xl shadow-gold/40">{data.primaryBtnText}</Link>
+            <Link href={data.secondaryBtnLink} className="btn-outline-light !border-gold-light/70 bg-black/20 !px-8 !py-3.5">{data.secondaryBtnText}</Link>
+          </div>
         </div>
       </div>
-
-      <a href="#next" aria-label="Scroll down" className="absolute bottom-8 left-1/2 flex h-12 w-7 -translate-x-1/2 justify-center rounded-full border border-cream/40 pt-2">
-        <span className="h-2.5 w-1 animate-bounce rounded-full bg-gold" />
-      </a>
     </section>
   );
 }

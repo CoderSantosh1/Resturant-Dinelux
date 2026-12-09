@@ -9,9 +9,9 @@ export default function ValuesSection({ data, center = true }: { data: IconCards
       <SectionTitle eyebrow={data.tagline} title={data.title} />
       <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
         {data.items.map((v) => (
-          <div key={v.title} className={`card-dark p-6 ${center ? "text-center" : ""}`}>
-            <span className={`grid h-14 w-14 place-items-center rounded-full bg-gold/15 text-gold ${center ? "mx-auto" : ""}`}><Icon name={v.icon} className="h-7 w-7" /></span>
-            <h3 className="mt-4 font-serif text-xl text-cream">{v.title}</h3><p className="mt-2 text-sm text-cream/60">{v.description}</p>
+          <div key={v.title} className={`card p-6 ${center ? "text-center" : ""}`}>
+            <span className={`grid h-14 w-14 place-items-center rounded-full bg-gold/15 text-gold-dark ${center ? "mx-auto" : ""}`}><Icon name={v.icon} className="h-7 w-7" /></span>
+            <h3 className="mt-4 font-serif text-xl text-ink">{v.title}</h3><p className="mt-2 text-sm text-ink/70">{v.description}</p>
           </div>
         ))}
       </div>

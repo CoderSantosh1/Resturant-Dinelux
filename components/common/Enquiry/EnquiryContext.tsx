@@ -60,8 +60,8 @@ export function EnquiryProvider({ children, form, enquiry }: { children: ReactNo
         </div>
       )}
 
-      <div aria-live="polite" className={`fixed bottom-6 left-1/2 z-[100] -translate-x-1/2 rounded-full border border-gold/40 bg-coal px-5 py-3 text-sm text-cream shadow-2xl transition-all duration-300 ${toast ? "opacity-100 translate-y-0" : "pointer-events-none opacity-0 translate-y-4"}`}>
-        <span className="mr-2 text-gold">✓</span>
+      <div aria-live="polite" className={`fixed bottom-6 left-1/2 z-[100] -translate-x-1/2 rounded-full border border-gold/40 bg-shell px-5 py-3 text-sm text-ink shadow-2xl transition-all duration-300 ${toast ? "opacity-100 translate-y-0" : "pointer-events-none opacity-0 translate-y-4"}`}>
+        <span className="mr-2 text-gold-dark">✓</span>
         {toast}
       </div>
     </EnquiryContext.Provider>

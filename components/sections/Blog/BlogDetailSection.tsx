@@ -39,9 +39,9 @@ export default function BlogDetailSection({ data, post, blogs }: { data: BlogDet
               ))}
             </div>
           </div>
-          <div className="rounded-2xl bg-ink p-6 text-center text-cream">
+          <div className="rounded-2xl bg-paper p-6 text-center text-ink">
             <h3 className="font-serif text-2xl">{data.ctaTitle}</h3>
-            <p className="mt-2 text-sm text-cream/60">{data.ctaText}</p>
+            <p className="mt-2 text-sm text-ink/70">{data.ctaText}</p>
             <Link href={data.ctaBtnLink} className="btn-gold mt-4">{data.ctaBtnText}</Link>
           </div>
         </aside>

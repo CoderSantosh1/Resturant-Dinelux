@@ -11,7 +11,7 @@ export default function SignatureDishesSection({ data, catalog }: { data: Signat
         {dishes.map((m) => (
           <div key={m.id} className="text-center">
             <Img src={m.image} alt={m.imageAlt} className="mx-auto aspect-square w-48 rounded-full border-4 border-gold/30 object-cover" />
-            <h3 className="mt-4 font-serif text-xl text-cream">{m.name}</h3><p className="text-gold">{catalog.currency}{m.price}</p>
+            <h3 className="mt-4 font-serif text-xl text-ink">{m.name}</h3><p className="text-gold-dark">{catalog.currency}{m.price}</p>
           </div>
         ))}
       </div>

@@ -192,6 +192,12 @@ export interface MenuItem {
   description: string;
   image: string;
   imageAlt: string;
+  /** URL part of the dish page: /menu/<slug> */
+  slug: string;
+  ingredients: string[];
+  /** codes from DietaryData.legend, e.g. "V", "GF" */
+  dietary: string[];
+  allergens: string[];
 }
 
 export interface MenuCatalogData {
@@ -200,6 +206,7 @@ export interface MenuCatalogData {
   searchPlaceholder: string;
   emptyText: string;
   enquireText: string;
+  viewText: string;
   items: MenuItem[];
 }
 
@@ -311,36 +318,8 @@ export interface ReservationData {
   submitText: string;
   successMessage: string;
   note: string;
-}
-
-export interface OrderHeroData {
-  tagline: string;
-  title: string;
-  subtitle: string;
-  description: string;
-  image: string;
-  imageAlt: string;
-  primaryBtnText: string;
-  primaryBtnLink: string;
-  secondaryBtnText: string;
-  secondaryBtnLink: string;
-  perks: Array<{
-    icon: IconKey;
-    text: string;
-  }>;
-}
-
-export interface OffersData {
-  btnText: string;
-  btnLink: string;
-  note: string;
-  offers: Array<{
-    title: string;
-    description: string;
-    code: string;
-    image: string;
-    gradient: string;
-  }>;
+  /** page to open after a successful submit, e.g. /thank-you */
+  redirectTo?: string;
 }
 
 export interface BlogItem {
@@ -386,6 +365,8 @@ export interface ContactFormData {
   fields: FormField[];
   submitText: string;
   successMessage: string;
+  /** page to open after a successful submit, e.g. /thank-you */
+  redirectTo?: string;
 }
 
 export interface MapData {
@@ -414,26 +395,8 @@ export interface FormSectionData {
   fields: FormField[];
   submitText: string;
   successMessage: string;
-}
-
-export interface HeroSimpleData {
-  tagline: string;
-  title: string;
-  subtitle?: string;
-  description: string;
-  bgImage: string;
-  btnText: string;
-  btnLink: string;
-}
-
-export interface RoomsData {
-  tagline: string;
-  title: string;
-  rooms: Array<{
-    name: string;
-    capacity: string;
-    image: string;
-  }>;
+  /** page to open after a successful submit, e.g. /thank-you */
+  redirectTo?: string;
 }
 
 export interface LocationData {
@@ -469,13 +432,165 @@ export interface EnquiryData {
   messageTemplate: string;
 }
 
+/* ---------------- added pages ---------------- */
+
+export interface DishDetailData {
+  backText: string;
+  backLink: string;
+  ingredientsTitle: string;
+  dietaryTitle: string;
+  allergensTitle: string;
+  noAllergensText: string;
+  enquireText: string;
+  reserveText: string;
+  reserveLink: string;
+  dietaryLink: string;
+  dietaryLinkText: string;
+  relatedTitle: string;
+  relatedLimit: number;
+}
+
+export interface DietaryData {
+  tagline: string;
+  title: string;
+  text: string;
+  legend: Array<{
+    code: string;
+    label: string;
+    description: string;
+  }>;
+  tableTitle: string;
+  columns: {
+    dish: string;
+    category: string;
+    dietary: string;
+    allergens: string;
+  };
+  noneText: string;
+  noteTitle: string;
+  note: string;
+  btnText: string;
+  btnLink: string;
+}
+
+export interface DrinksData {
+  tagline: string;
+  title: string;
+  text: string;
+  image: string;
+  imageAlt: string;
+  groups: Array<{
+    title: string;
+    items: Array<{
+      name: string;
+      description: string;
+      note: string;
+    }>;
+  }>;
+  note: string;
+}
+
+export interface SetMenusData {
+  tagline: string;
+  title: string;
+  text: string;
+  menus: Array<{
+    name: string;
+    time: string;
+    image: string;
+    imageAlt: string;
+    courses: Array<{
+      course: string;
+      dish: string;
+    }>;
+    note: string;
+    featured?: boolean;
+  }>;
+  featuredText: string;
+  btnText: string;
+  btnLink: string;
+}
+
+export interface StepsData {
+  tagline: string;
+  title: string;
+  steps: Array<{
+    title: string;
+    text: string;
+  }>;
+}
+
+export interface AwardsData {
+  tagline: string;
+  title: string;
+  awards: Array<{
+    year: string;
+    title: string;
+    organisation: string;
+  }>;
+}
+
+export interface PressData {
+  tagline: string;
+  title: string;
+  quotes: Array<{
+    publication: string;
+    quote: string;
+    date: string;
+  }>;
+}
+
+export interface CateringPackagesData {
+  tagline: string;
+  title: string;
+  text: string;
+  packages: Array<{
+    name: string;
+    serves: string;
+    description: string;
+    items: string[];
+    featured?: boolean;
+  }>;
+  featuredText: string;
+  btnText: string;
+  btnLink: string;
+}
+
+export interface OccasionsData {
+  tagline: string;
+  title: string;
+  text: string;
+  occasions: Array<{
+    title: string;
+    image: string;
+    imageAlt: string;
+    text: string;
+    includes: string[];
+  }>;
+  includesTitle: string;
+  btnText: string;
+  btnLink: string;
+}
+
+export interface ThankYouData {
+  tagline: string;
+  title: string;
+  text: string;
+  stepsTitle: string;
+  steps: string[];
+  image: string;
+  imageAlt: string;
+  primaryBtnText: string;
+  primaryBtnLink: string;
+  secondaryBtnText: string;
+  secondaryBtnLink: string;
+}
+
 /* ---------------- derived item types ---------------- */
 
 export type NavigationItem = HeaderData["navigation"][number];
 export type BreadcrumbItem = PageBannerData["breadcrumbs"][number];
 export type GalleryItem = GalleryData["images"][number];
-export type OfferItem = OffersData["offers"][number];
-export type RoomItem = RoomsData["rooms"][number];
 export type LegalSection = LegalData["sections"][number];
 
 /* ---------------- page template config ---------------- */

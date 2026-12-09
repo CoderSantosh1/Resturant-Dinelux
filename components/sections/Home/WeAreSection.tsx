@@ -13,9 +13,9 @@ export default function WeAreSection({ data }: { data: HomeAboutData }) {
       </div>
       <div>
         <SectionTitle align="left" eyebrow={data.tagline} title={data.title} />
-        <p className="leading-relaxed text-cream/65">{data.description}</p>
+        <p className="leading-relaxed text-ink/70">{data.description}</p>
         <ul className="mt-6 grid gap-3 sm:grid-cols-2">
-          {data.points.map((x) => <li key={x} className="flex items-center gap-2 text-sm text-cream/80"><span className="h-1.5 w-1.5 rotate-45 bg-gold" />{x}</li>)}
+          {data.points.map((x) => <li key={x} className="flex items-center gap-2 text-sm text-ink/80"><span className="h-1.5 w-1.5 rotate-45 bg-gold" />{x}</li>)}
         </ul>
         <Link href={data.btnLink} className="btn-outline mt-8">{data.btnText} <Arrow className="h-4 w-4" /></Link>
       </div>

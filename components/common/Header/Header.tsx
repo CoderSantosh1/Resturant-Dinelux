@@ -30,28 +30,46 @@ export default function Header({ data }: { data: HeaderData }) {
   useEffect(() => { document.body.style.overflow = open ? "hidden" : ""; }, [open]);
 
   const active = (href: string) => (href === "/" ? path === "/" : path.startsWith(href));
+  // Dark glass only over the home hero photo; everywhere else (and once scrolled) the header is light.
+  const glass = path === "/" && !scrolled && !open;
+
+  const navLink = (on: boolean) =>
+    `relative rounded-full border px-4 py-1.5 text-sm transition ${
+      on
+        ? glass ? "border-gold-light/80 text-gold-light" : "border-gold text-gold-dark"
+        : glass ? "border-transparent text-white/85 hover:text-gold-light" : "border-transparent text-ink/75 hover:text-gold-dark"
+    }`;
 
   return (
-    <header className={`fixed inset-x-0 top-0 z-50 transition-all duration-300 ${scrolled || open ? "bg-ink/95 shadow-lg shadow-black/40 backdrop-blur" : "bg-gradient-to-b from-black/70 to-transparent"}`}>
+    <header
+      className={`fixed inset-x-0 top-0 z-50 border-b transition-all duration-300 ${
+        glass ? "border-gold/15 bg-[#1c160f]/85 backdrop-blur-md" : "border-line bg-card/95 shadow-sm backdrop-blur"
+      }`}
+    >
       <div className="container-x flex h-16 items-center justify-between gap-4 lg:h-20">
-        <Link href={data.logoUrl} className="flex items-center gap-2 text-gold">
-          <Logo className="h-7 w-7" />
-          <span className="font-serif text-2xl font-bold tracking-wide text-cream">{data.logoText}<span className="text-gold">{data.logoAccent}</span></span>
+        <Link href={data.logoUrl} className={`flex items-center gap-2.5 ${glass ? "text-gold-light" : "text-gold-dark"}`}>
+          <Logo className="h-9 w-8" />
+          <span className={`font-serif text-2xl font-bold tracking-wide ${glass ? "text-gold-light" : "text-ink"}`}>
+            {data.logoText}<span className={glass ? "text-gold-light" : "text-gold-dark"}>{data.logoAccent}</span>
+          </span>
         </Link>
 
-        <nav className="hidden items-center gap-6 lg:flex">
+        <nav className="hidden items-center gap-1 lg:flex">
           {links.map((n) => (
-            <Link key={n.url} href={n.url} className={`text-sm transition hover:text-gold ${active(n.url) ? "text-gold" : "text-cream/80"}`}>{n.label}</Link>
+            <Link key={n.url} href={n.url} className={navLink(active(n.url))}>
+              {n.label}
+              {active(n.url) && <span className={`absolute -bottom-2.5 left-1/2  -translate-x-1/2 rounded-full ${glass ? "bg-gold-light" : "bg-gold"}`} />}
+            </Link>
           ))}
           {dropdowns.map((d) => (
             <div key={d.label} className="relative" onMouseEnter={() => setMore(true)} onMouseLeave={() => setMore(false)}>
-              <button onClick={() => setMore((v) => !v)} className="flex items-center gap-1 text-sm text-cream/80 hover:text-gold" aria-expanded={more}>
+              <button onClick={() => setMore((v) => !v)} className={`${navLink(d.dropdownItems?.some((p) => active(p.url)) ?? false)} flex items-center gap-1`} aria-expanded={more}>
                 {d.label} <Chevron className={`h-4 w-4 transition ${more ? "rotate-180" : ""}`} />
               </button>
               <div className={`absolute right-0 top-full pt-4 transition ${more ? "visible opacity-100" : "invisible opacity-0"}`}>
-                <div className="grid w-80 grid-cols-2 gap-1 rounded-2xl border border-white/10 bg-coal p-3 shadow-2xl">
+                <div className="grid w-[26rem] grid-cols-2 gap-1 rounded-2xl border border-line bg-card p-3 shadow-xl">
                   {d.dropdownItems?.map((p) => (
-                    <Link key={p.url} href={p.url} className={`rounded-lg px-3 py-2 text-sm hover:bg-white/5 hover:text-gold ${active(p.url) ? "text-gold" : "text-cream/80"}`}>{p.label}</Link>
+                    <Link key={p.url} href={p.url} className={`rounded-lg px-3 py-2 text-sm transition hover:bg-shell hover:text-gold-dark ${active(p.url) ? "bg-shell text-gold-dark" : "text-ink/80"}`}>{p.label}</Link>
                   ))}
                 </div>
               </div>
@@ -60,8 +78,8 @@ export default function Header({ data }: { data: HeaderData }) {
         </nav>
 
         <div className="flex items-center gap-3">
-          <Link href={data.ctaUrl} className="btn-gold hidden !px-5 !py-2.5 sm:inline-flex">{data.ctaText}</Link>
-          <button className="rounded-full p-2 text-cream lg:hidden" onClick={() => setOpen((v) => !v)} aria-label="Toggle menu">
+          <Link href={data.ctaUrl} className="btn-gold hidden !px-6 !py-2.5 shadow-gold/40 sm:inline-flex">{data.ctaText}</Link>
+          <button className={`rounded-full p-2 lg:hidden ${glass ? "text-white" : "text-ink"}`} onClick={() => setOpen((v) => !v)} aria-label="Toggle menu">
             {open ? <Close className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
           </button>
         </div>
@@ -70,14 +88,14 @@ export default function Header({ data }: { data: HeaderData }) {
       <div className={`lg:hidden overflow-y-auto transition-all duration-300 ${open ? "max-h-[calc(100dvh-4rem)] opacity-100" : "max-h-0 opacity-0"}`}>
         <div className="container-x space-y-1 pb-8 pt-2">
           {links.map((n) => (
-            <Link key={n.url} href={n.url} className={`block rounded-lg px-3 py-3 text-base ${active(n.url) ? "bg-white/5 text-gold" : "text-cream/90"}`}>{n.label}</Link>
+            <Link key={n.url} href={n.url} className={`block rounded-lg px-3 py-3 text-base ${active(n.url) ? "bg-shell text-gold-dark" : "text-ink/85"}`}>{n.label}</Link>
           ))}
           {dropdowns.map((d) => (
             <div key={d.label}>
               <p className="eyebrow px-3 pt-4">{data.mobileMoreTitle}</p>
               <div className="grid grid-cols-2 gap-1">
                 {d.dropdownItems?.map((p) => (
-                  <Link key={p.url} href={p.url} className={`rounded-lg px-3 py-2.5 text-sm ${active(p.url) ? "bg-white/5 text-gold" : "text-cream/75"}`}>{p.label}</Link>
+                  <Link key={p.url} href={p.url} className={`rounded-lg px-3 py-2.5 text-sm ${active(p.url) ? "bg-shell text-gold-dark" : "text-ink/75"}`}>{p.label}</Link>
                 ))}
               </div>
             </div>
