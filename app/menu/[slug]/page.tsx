@@ -28,7 +28,6 @@ export default async function DishDetail({ params }: Props) {
       data={sections.DishDetail.variants.DineLuxDishDetail1}
       dish={dish}
       dishes={dishes}
-      legend={sections.DietaryInfo.variants.DineLuxDietary1.legend}
     />
   );
 }

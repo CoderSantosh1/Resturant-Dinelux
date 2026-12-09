@@ -1,12 +1,12 @@
 import Link from "next/link";
-import type { DishDetailData, DietaryData, MenuItem } from "@/type/section";
+import type { DishDetailData, MenuItem } from "@/type/section";
 import Img from "@/components/ui/Img";
 import SectionTitle from "@/components/ui/SectionTitle";
 import EnquireButton from "@/components/ui/EnquireButton";
 import DietaryBadges from "@/components/ui/DietaryBadges";
 
 /** pages["menu-detail"].expand = "MenuCatalog.items" → `dish` is one item of that array */
-export default function DishDetailSection({ data, dish, dishes, legend }: { data: DishDetailData; dish: MenuItem; dishes: MenuItem[]; legend: DietaryData["legend"] }) {
+export default function DishDetailSection({ data, dish, dishes }: { data: DishDetailData; dish: MenuItem; dishes: MenuItem[] }) {
   const others = dishes.filter((d) => d.slug !== dish.slug);
   const related = [...others.filter((d) => d.category === dish.category), ...others.filter((d) => d.category !== dish.category)].slice(0, data.relatedLimit);
 
@@ -25,7 +25,7 @@ export default function DishDetailSection({ data, dish, dishes, legend }: { data
               <p className="mt-4 text-lg leading-relaxed text-ink/70">{dish.description}</p>
 
               <h2 className="mt-7 text-xs font-semibold uppercase tracking-[0.2em] text-ink/60">{data.dietaryTitle}</h2>
-              <DietaryBadges codes={dish.dietary} legend={legend} className="mt-2" />
+              <DietaryBadges codes={dish.dietary} legend={data.dietaryLegend} className="mt-2" />
 
               <div className="card mt-7 p-6">
                 <h2 className="font-serif text-xl text-ink">{data.ingredientsTitle}</h2>
@@ -36,7 +36,6 @@ export default function DishDetailSection({ data, dish, dishes, legend }: { data
                 </ul>
                 <p className="mt-5 border-t border-line pt-4 text-sm text-ink/65">
                   <span className="font-medium text-ink">{data.allergensTitle}:</span> {dish.allergens.length ? dish.allergens.join(", ") : data.noAllergensText}
-                  <Link href={data.dietaryLink} className="ml-2 text-gold-dark underline underline-offset-2">{data.dietaryLinkText}</Link>
                 </p>
               </div>
 

@@ -67,11 +67,6 @@
                   "label": "Set Menus",
                   "url": "/set-menus"
                 },
-                
-                {
-                  "label": "Our Ingredients",
-                  "url": "/our-ingredients"
-                },
                 {
                   "label": "Awards & Press",
                   "url": "/awards-press"
@@ -102,8 +97,8 @@
           "description": "Experience the art of fine dining. Exquisite flavours crafted with passion and served in an elegant ambience.",
           "columnTitles": {
             "quickLinks": "Quick Links",
-            "contact": "Contact",
-            "newsletter": "Newsletter"
+            "explore": "Explore",
+            "contact": "Contact"
           },
           "quickLinks": [
             {
@@ -135,6 +130,36 @@
               "url": "/contact"
             }
           ],
+          "exploreLinks": [
+            {
+              "label": "Drinks & Wine",
+              "url": "/drinks"
+            },
+            {
+              "label": "Set Menus",
+              "url": "/set-menus"
+            },
+            {
+              "label": "Catering",
+              "url": "/catering"
+            },
+            {
+              "label": "Celebrations",
+              "url": "/celebrations"
+            },
+            {
+              "label": "Awards & Press",
+              "url": "/awards-press"
+            },
+            {
+              "label": "Testimonials",
+              "url": "/testimonials"
+            },
+            {
+              "label": "Location",
+              "url": "/location"
+            }
+          ],
           "contact": {
             "address": "123 Food Street, USA, 10001",
             "phone": "+1 000 000 0000",
@@ -158,12 +183,6 @@
                 "url": "https://www.youtube.com/"
               }
             ]
-          },
-          "newsletter": {
-            "text": "Get offers, new dishes and event invites in your inbox.",
-            "placeholder": "Your email",
-            "buttonText": "Subscribe",
-            "successMessage": "Thanks for subscribing!"
           },
           "copyright": "© 2026 DineLux. All rights reserved.powered by",
           "tagline": "Lestow",
@@ -467,42 +486,6 @@
                 }
               ]
             },
-            "dietary-info": {
-              "components": [
-                {
-                  "key": "PageBanner",
-                  "component": "DineLuxDietaryPageBanner1"
-                },
-                {
-                  "key": "DietaryInfo",
-                  "component": "DineLuxDietary1"
-                }
-              ]
-            },
-            "our-ingredients": {
-              "components": [
-                {
-                  "key": "PageBanner",
-                  "component": "DineLuxIngredientsPageBanner1"
-                },
-                {
-                  "key": "AboutStory",
-                  "component": "DineLuxIngredientsStory1"
-                },
-                {
-                  "key": "CompanyValues",
-                  "component": "DineLuxIngredientSources1"
-                },
-                {
-                  "key": "ProcessSteps",
-                  "component": "DineLuxFarmSteps1"
-                },
-                {
-                  "key": "CtaBanner",
-                  "component": "CtaBanner"
-                }
-              ]
-            },
             "awards-press": {
               "components": [
                 {
@@ -690,30 +673,6 @@
                 }
               ]
             },
-            "DineLuxIngredientsStory1": {
-              "tagline": "Farm to table",
-              "title": "Great food starts long before the kitchen",
-              "paragraphs": [
-                "We buy from farmers, fishermen and growers we know by name. Most of our produce travels less than 100 miles to reach your plate.",
-                "Our menu changes with the seasons, so every ingredient is picked at its best and cooked the same day it arrives."
-              ],
-              "image": "/images/menu/garden-salad.jpg",
-              "imageAlt": "Fresh seasonal salad",
-              "stats": [
-                {
-                  "value": "25+",
-                  "label": "Local farms"
-                },
-                {
-                  "value": "100 mi",
-                  "label": "Average distance"
-                },
-                {
-                  "value": "Daily",
-                  "label": "Fresh deliveries"
-                }
-              ]
-            },
             "DineLuxCateringIntro1": {
               "tagline": "DineLux at your venue",
               "title": "Our kitchen, at your event",
@@ -765,32 +724,6 @@
                   "icon": "star",
                   "title": "Consistency",
                   "description": "The same perfect dish, every time."
-                }
-              ]
-            },
-            "DineLuxIngredientSources1": {
-              "tagline": "Where it comes from",
-              "title": "Our Sources",
-              "items": [
-                {
-                  "icon": "leaf",
-                  "title": "Local Farms",
-                  "description": "Vegetables, herbs and greens picked the morning they arrive."
-                },
-                {
-                  "icon": "truck",
-                  "title": "Day-boat Fish",
-                  "description": "Line-caught fish delivered fresh from the coast every day."
-                },
-                {
-                  "icon": "award",
-                  "title": "Heritage Meat",
-                  "description": "Free-range, grass-fed meat from small farms we visit."
-                },
-                {
-                  "icon": "shield",
-                  "title": "Honest Pantry",
-                  "description": "Organic flour, olive oil and spices with no shortcuts."
                 }
               ]
             }
@@ -1556,36 +1489,6 @@
                 },
                 {
                   "label": "Set & Tasting Menus"
-                }
-              ]
-            },
-            "DineLuxDietaryPageBanner1": {
-              "title": "Dietary Info",
-              "tagline": "Good food for everyone",
-              "backgroundImage": "/images/menu/buddha-bowl.jpg",
-              "backgroundImageAlt": "",
-              "breadcrumbs": [
-                {
-                  "label": "Home",
-                  "url": "/"
-                },
-                {
-                  "label": "Dietary Info"
-                }
-              ]
-            },
-            "DineLuxIngredientsPageBanner1": {
-              "title": "Our Ingredients",
-              "tagline": "Fresh, local, seasonal",
-              "backgroundImage": "/images/chef/kitchen.jpg",
-              "backgroundImageAlt": "",
-              "breadcrumbs": [
-                {
-                  "label": "Home",
-                  "url": "/"
-                },
-                {
-                  "label": "Our Ingredients"
                 }
               ]
             },
@@ -2401,58 +2304,30 @@
               "enquireText": "Enquire About This Dish",
               "reserveText": "Reserve a Table",
               "reserveLink": "/reservation",
-              "dietaryLink": "/dietary-info",
-              "dietaryLinkText": "Full dietary & allergen guide",
               "relatedTitle": "You may also like",
-              "relatedLimit": 3
-            }
-          }
-        },
-        "DietaryInfo": {
-          "variants": {
-            "DineLuxDietary1": {
-              "tagline": "Eat with confidence",
-              "title": "Dietary & Allergen Guide",
-              "text": "Every dish on our menu is marked so you can choose with ease. Tell your server about any allergy and our kitchen will take care of you.",
-              "legend": [
+              "relatedLimit": 3,
+              "dietaryLegend": [
                 {
                   "code": "V",
-                  "label": "Vegetarian",
-                  "description": "No meat or fish."
+                  "label": "Vegetarian"
                 },
                 {
                   "code": "VG",
-                  "label": "Vegan",
-                  "description": "No animal products at all."
+                  "label": "Vegan"
                 },
                 {
                   "code": "GF",
-                  "label": "Gluten-free",
-                  "description": "Made without gluten ingredients."
+                  "label": "Gluten-free"
                 },
                 {
                   "code": "DF",
-                  "label": "Dairy-free",
-                  "description": "No milk, butter, cream or cheese."
+                  "label": "Dairy-free"
                 },
                 {
                   "code": "NF",
-                  "label": "Nut-free",
-                  "description": "Prepared without nuts."
+                  "label": "Nut-free"
                 }
-              ],
-              "tableTitle": "Dish by dish",
-              "columns": {
-                "dish": "Dish",
-                "category": "Category",
-                "dietary": "Suitable for",
-                "allergens": "Contains"
-              },
-              "noneText": "—",
-              "noteTitle": "A note from our kitchen",
-              "note": "Our kitchen handles gluten, nuts, dairy, egg, fish and sesame. We take great care to avoid cross-contact, but we cannot guarantee any dish is completely free of allergens. Please speak to us before you order.",
-              "btnText": "Ask Our Team",
-              "btnLink": "/contact"
+              ]
             }
           }
         },
@@ -2663,28 +2538,6 @@
         },
         "ProcessSteps": {
           "variants": {
-            "DineLuxFarmSteps1": {
-              "tagline": "The journey",
-              "title": "From Farm to Your Plate",
-              "steps": [
-                {
-                  "title": "Grown with care",
-                  "text": "Our partner farms grow without harsh chemicals and harvest at peak flavour."
-                },
-                {
-                  "title": "Delivered fresh",
-                  "text": "Produce arrives every morning and is checked by our chefs on arrival."
-                },
-                {
-                  "title": "Cooked the same day",
-                  "text": "Sauces, breads and pastas are made from scratch in our kitchen."
-                },
-                {
-                  "title": "Served to you",
-                  "text": "Plated simply so the ingredients can speak for themselves."
-                }
-              ]
-            },
             "DineLuxCateringSteps1": {
               "tagline": "How it works",
               "title": "Catering in 4 Easy Steps",

@@ -76,17 +76,13 @@ export interface FooterData {
   description: string;
   columnTitles: {
     quickLinks: string;
+    explore: string;
     contact: string;
-    newsletter: string;
   };
   quickLinks: LinkItem[];
+  /** extra pages shown in the footer "Explore" column */
+  exploreLinks: LinkItem[];
   contact: ContactData;
-  newsletter: {
-    text: string;
-    placeholder: string;
-    buttonText: string;
-    successMessage: string;
-  };
   copyright: string;
   tagline: string;
   legalLinks: LinkItem[];
@@ -195,7 +191,7 @@ export interface MenuItem {
   /** URL part of the dish page: /menu/<slug> */
   slug: string;
   ingredients: string[];
-  /** codes from DietaryData.legend, e.g. "V", "GF" */
+  /** codes from DishDetailData.dietaryLegend, e.g. "V", "GF" */
   dietary: string[];
   allergens: string[];
 }
@@ -444,33 +440,15 @@ export interface DishDetailData {
   enquireText: string;
   reserveText: string;
   reserveLink: string;
-  dietaryLink: string;
-  dietaryLinkText: string;
   relatedTitle: string;
   relatedLimit: number;
+  /** names for the dietary codes on each dish, e.g. GF → Gluten-free */
+  dietaryLegend: DietaryLegendItem[];
 }
 
-export interface DietaryData {
-  tagline: string;
-  title: string;
-  text: string;
-  legend: Array<{
-    code: string;
-    label: string;
-    description: string;
-  }>;
-  tableTitle: string;
-  columns: {
-    dish: string;
-    category: string;
-    dietary: string;
-    allergens: string;
-  };
-  noneText: string;
-  noteTitle: string;
-  note: string;
-  btnText: string;
-  btnLink: string;
+export interface DietaryLegendItem {
+  code: string;
+  label: string;
 }
 
 export interface DrinksData {

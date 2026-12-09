@@ -17,7 +17,7 @@ export default function MenuGrid({ catalog, limit, showFilter = true, showSearch
 
   return (
     <div>
-      {(showFilter || showSearch) && (
+      {(showFilter ) && (
         <div className="mb-8 flex flex-col items-center gap-4">
           {showFilter && (
            <div className="flex max-w-full gap-2 overflow-x-auto pb-1 scrollbar-none">
@@ -26,7 +26,7 @@ export default function MenuGrid({ catalog, limit, showFilter = true, showSearch
               ))}
             </div>
           )}
-          {showSearch && <input value={q} onChange={(e) => setQ(e.target.value)} placeholder={catalog.searchPlaceholder} aria-label={catalog.searchPlaceholder} className="input max-w-md" />}
+          {/* {showSearch && <input value={q} onChange={(e) => setQ(e.target.value)} placeholder={catalog.searchPlaceholder} aria-label={catalog.searchPlaceholder} className="input max-w-md" />} */}
         </div>
       )}
       <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">

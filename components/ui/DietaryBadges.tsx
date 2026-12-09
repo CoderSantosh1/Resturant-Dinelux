@@ -1,9 +1,9 @@
-import type { DietaryData } from "@/type/section";
+import type { DietaryLegendItem } from "@/type/section";
 
-type Props = { codes: string[]; legend: DietaryData["legend"]; compact?: boolean; className?: string };
+type Props = { codes: string[]; legend: DietaryLegendItem[]; className?: string };
 
-/** Dietary marks (V, VG, GF…). compact shows only the code, with the full name on hover. */
-export default function DietaryBadges({ codes, legend, compact = false, className = "" }: Props) {
+/** Dietary marks (V, VG, GF…) with their full names. */
+export default function DietaryBadges({ codes, legend, className = "" }: Props) {
   return (
     <div className={`flex flex-wrap gap-1.5 ${className}`}>
       {codes.map((code) => {
@@ -11,7 +11,7 @@ export default function DietaryBadges({ codes, legend, compact = false, classNam
         return (
           <span key={code} title={label} className="inline-flex items-center gap-1.5 rounded-full border border-gold/40 bg-gold/10 px-2.5 py-1 text-[11px] font-medium text-gold-dark">
             <b className="font-semibold">{code}</b>
-            {!compact && <span className="text-ink/70">{label}</span>}
+            <span className="text-ink/70">{label}</span>
           </span>
         );
       })}

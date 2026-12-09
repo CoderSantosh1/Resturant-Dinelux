@@ -1,18 +1,16 @@
-
 import Link from "next/link";
 import type { FooterData } from "@/type/section";
 import { Logo, Phone, Mail, Pin, Clock, SocialLinks } from "@/components/ui/Icons";
-import NewsletterForm from "./NewsletterForm";
 
 export default function Footer({ data }: { data: FooterData }) {
   const c = data.contact;
 
   return (
     <footer className="border-t border-line bg-shell">
-      <div className="container-x grid grid-cols-2 gap-x-5 gap-y-10 py-14 sm:gap-10 lg:grid-cols-4">
+      <div className="container-x grid grid-cols-2 gap-x-6 gap-y-10 py-14 md:grid-cols-4 lg:grid-cols-12 lg:gap-x-10">
 
         {/* Brand Section */}
-        <div className="col-span-2 lg:col-span-1">
+        <div className="col-span-2 md:col-span-4 lg:col-span-4 lg:pr-6">
           <Link href={data.logoUrl} className="flex items-center gap-2 text-gold-dark">
             <Logo />
             <span className="font-serif text-2xl font-bold text-ink">
@@ -21,7 +19,7 @@ export default function Footer({ data }: { data: FooterData }) {
             </span>
           </Link>
 
-          <p className="mt-4 text-sm leading-relaxed text-ink/70">
+          <p className="mt-4 max-w-sm text-sm leading-relaxed text-ink/70">
             {data.description}
           </p>
 
@@ -34,7 +32,7 @@ export default function Footer({ data }: { data: FooterData }) {
         </div>
 
         {/* Quick Links */}
-        <div>
+        <div className="lg:col-span-2">
           <h4 className="font-serif text-lg text-ink">
             {data.columnTitles.quickLinks}
           </h4>
@@ -53,8 +51,28 @@ export default function Footer({ data }: { data: FooterData }) {
           </ul>
         </div>
 
+        {/* Explore: extra pages */}
+        <div className="lg:col-span-3">
+          <h4 className="font-serif text-lg text-ink">
+            {data.columnTitles.explore}
+          </h4>
+
+          <ul className="mt-4 space-y-2 text-sm">
+            {data.exploreLinks.map((n) => (
+              <li key={n.url}>
+                <Link
+                  className="text-ink/70 transition-colors hover:text-gold-dark"
+                  href={n.url}
+                >
+                  {n.label}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </div>
+
         {/* Contact Us */}
-        <div className="min-w-0">
+        <div className="col-span-2 min-w-0 lg:col-span-3">
           <h4 className="font-serif text-lg text-ink">
             {data.columnTitles.contact}
           </h4>
@@ -99,18 +117,6 @@ export default function Footer({ data }: { data: FooterData }) {
           </ul>
         </div>
 
-        {/* Newsletter */}
-        <div className="col-span-2 lg:col-span-1">
-          <h4 className="font-serif text-lg text-ink">
-            {data.columnTitles.newsletter}
-          </h4>
-
-          <p className="mt-4 text-sm text-ink/70">
-            {data.newsletter.text}
-          </p>
-
-          <NewsletterForm data={data.newsletter} />
-        </div>
       </div>
 
       {/* Copyright */}
